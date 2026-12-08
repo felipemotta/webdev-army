@@ -1,0 +1,11 @@
+# Data and jurisdiction inventory
+- Operator legal name, business address, contact (owner to supply; do not invent):
+- Establishment, markets actively targeted, languages, age audience:
+- Website model (information / external sales / direct checkout / accounts):
+- Hosting/CDN, forms, email, analytics, embeds, payment, fonts, third parties:
+- Personal data categories, purposes, lawful bases to verify, recipient/processor, storage locations, retention, transfers and safeguards:
+- Cookies/local storage/SDK/pixels: name, provider, purpose, lifetime, necessary/optional, actual trigger and data collected:
+- Rights request contact/process and deletion plan:
+- Children, sensitive data, regulated services, DPIA/DPO/representative triggers:
+- Applicable jurisdictions and counsel review status:
+- Unknowns / owner decisions:

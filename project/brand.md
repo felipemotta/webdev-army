@@ -1,0 +1,12 @@
+# Brand brief (owner input; no inherited brand)
+- Purpose / mission:
+- Core promise and differentiation:
+- Target audience and desired feeling:
+- Brand values and personality:
+- Tone of voice / words to avoid:
+- Approved logo and asset paths / licenses:
+- Palette and type preferences (or open for challenge):
+- Imagery / layout / motion references:
+- Brand non-negotiables:
+- What the brand manager may challenge:
+- Approved direction and decision date:

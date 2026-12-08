@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title id="title">Responsive layout patterns</title><desc id="desc">Mobile stacks content vertically, tablet uses two columns, desktop uses an adaptive three-column grid. Each has navigation, hero, offering and conversion sections.</desc>
+<rect width="960" height="420" rx="20" fill="#101b2b"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#edf3fa"><text x="32" y="37" font-size="14" font-weight="700" letter-spacing="2" fill="#91b9dc">WEBDEV ARMY / DESIGN SYSTEM</text><text x="32" y="67" font-size="24" font-weight="700">One experience. Every screen.</text></g>
+<rect x="52" y="86" width="151" height="268" rx="12" fill="#0b1421" stroke="#58728e" stroke-width="1.5"/>
+<rect x="60" y="95" width="135" height="250" rx="6" fill="#17283d"/>
+<rect x="66" y="101" width="123" height="16" rx="3" fill="#29425b"/>
+<rect x="72" y="106" width="30.75" height="5" rx="2" fill="#97bedf"/>
+<rect x="181" y="107" width="5" height="3" rx="1" fill="#7f9bb4"/>
+<rect x="172" y="107" width="5" height="3" rx="1" fill="#7f9bb4"/>
+<rect x="163" y="107" width="5" height="3" rx="1" fill="#7f9bb4"/>
+<rect x="66" y="123" width="123" height="76" rx="4" fill="#24425f"/>
+<rect x="73" y="130" width="109" height="30" rx="3" fill="#476987"/>
+<rect x="74" y="166" width="67.65" height="6" rx="2" fill="#c1dbef"/>
+<rect x="74" y="178" width="45.51" height="9" rx="2" fill="#88b8df"/>
+<text x="67" y="216" fill="#a6bfd6" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" text-anchor="start">OFFERING</text>
+<rect x="66.0" y="222" width="123.0" height="33" rx="4" fill="#2b425a"/>
+<rect x="71.0" y="227" width="113.0" height="17" rx="3" fill="#52738f"/>
+<rect x="71.0" y="247" width="63.96" height="4" rx="2" fill="#a4bdd1"/>
+<rect x="66.0" y="260" width="123.0" height="33" rx="4" fill="#2b425a"/>
+<rect x="71.0" y="265" width="113.0" height="17" rx="3" fill="#52738f"/>
+<rect x="71.0" y="285" width="63.96" height="4" rx="2" fill="#a4bdd1"/>
+<rect x="66" y="302" width="123" height="26" rx="4" fill="#29425b"/>
+<text x="127.5" y="318" fill="#d1e2f0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" text-anchor="middle">STORY / CTA</text>
+<rect x="66" y="330" width="123" height="8" rx="2" fill="#334d66"/>
+<text x="127.5" y="379" fill="#edf3fa" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Mobile</text>
+<text x="127.5" y="398" fill="#a9bed1" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">Content-first stacking</text>
+<rect x="247" y="104" width="259" height="250" rx="12" fill="#0b1421" stroke="#58728e" stroke-width="1.5"/>
+<rect x="255" y="113" width="243" height="232" rx="6" fill="#17283d"/>
+<rect x="261" y="119" width="231" height="16" rx="3" fill="#29425b"/>
+<rect x="267" y="124" width="32" height="5" rx="2" fill="#97bedf"/>
+<rect x="484" y="125" width="5" height="3" rx="1" fill="#7f9bb4"/>
+<rect x="475" y="125" width="5" height="3" rx="1" fill="#7f9bb4"/>
+<rect x="466" y="125" width="5" height="3" rx="1" fill="#7f9bb4"/>
+<rect x="261" y="141" width="231" height="64" rx="4" fill="#24425f"/>
+<rect x="269" y="154" width="90.09" height="8" rx="2" fill="#c1dbef"/>
+<rect x="269" y="168" width="69.3" height="4" rx="2" fill="#7799b9"/>
+<rect x="269" y="180" width="50.82" height="11" rx="2" fill="#88b8df"/>
+<rect x="388.05" y="148" width="92.4" height="50" rx="3" fill="#476987"/>
+<text x="262" y="222" fill="#a6bfd6" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" text-anchor="start">OFFERING</text>
+<rect x="261.0" y="228" width="112.5" height="54" rx="4" fill="#2b425a"/>
+<rect x="266.0" y="233" width="102.5" height="31" rx="3" fill="#52738f"/>
+<rect x="266.0" y="270" width="58.5" height="4" rx="2" fill="#a4bdd1"/>
+<rect x="379.5" y="228" width="112.5" height="54" rx="4" fill="#2b425a"/>
+<rect x="384.5" y="233" width="102.5" height="31" rx="3" fill="#52738f"/>
+<rect x="384.5" y="270" width="58.5" height="4" rx="2" fill="#a4bdd1"/>
+<rect x="261" y="290" width="231" height="26" rx="4" fill="#29425b"/>
+<text x="376.5" y="306" fill="#d1e2f0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" text-anchor="middle">STORY / CTA</text>
+<rect x="261" y="330" width="231" height="8" rx="2" fill="#334d66"/>
+<text x="376.5" y="379" fill="#edf3fa" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Tablet</text>
+<text x="376.5" y="398" fill="#a9bed1" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">Adaptive two-column layout</text>
+<rect x="548" y="116" width="365" height="238" rx="12" fill="#0b1421" stroke="#58728e" stroke-width="1.5"/>
+<rect x="556" y="125" width="349" height="220" rx="6" fill="#17283d"/>
+<rect x="562" y="131" width="337" height="16" rx="3" fill="#29425b"/>
+<rect x="568" y="136" width="32" height="5" rx="2" fill="#97bedf"/>
+<rect x="891" y="137" width="5" height="3" rx="1" fill="#7f9bb4"/>
+<rect x="882" y="137" width="5" height="3" rx="1" fill="#7f9bb4"/>
+<rect x="873" y="137" width="5" height="3" rx="1" fill="#7f9bb4"/>
+<rect x="562" y="153" width="337" height="64" rx="4" fill="#24425f"/>
+<rect x="570" y="166" width="131.43" height="8" rx="2" fill="#c1dbef"/>
+<rect x="570" y="180" width="101.1" height="4" rx="2" fill="#7799b9"/>
+<rect x="570" y="192" width="74.14" height="11" rx="2" fill="#88b8df"/>
+<rect x="747.35" y="160" width="134.8" height="50" rx="3" fill="#476987"/>
+<text x="563" y="234" fill="#a6bfd6" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" text-anchor="start">OFFERING</text>
+<rect x="562.0" y="240" width="108.33333333333333" height="54" rx="4" fill="#2b425a"/>
+<rect x="567.0" y="245" width="98.33333333333333" height="31" rx="3" fill="#52738f"/>
+<rect x="567.0" y="282" width="56.333333333333336" height="4" rx="2" fill="#a4bdd1"/>
+<rect x="676.3333333333334" y="240" width="108.33333333333333" height="54" rx="4" fill="#2b425a"/>
+<rect x="681.3333333333334" y="245" width="98.33333333333333" height="31" rx="3" fill="#52738f"/>
+<rect x="681.3333333333334" y="282" width="56.333333333333336" height="4" rx="2" fill="#a4bdd1"/>
+<rect x="790.6666666666666" y="240" width="108.33333333333333" height="54" rx="4" fill="#2b425a"/>
+<rect x="795.6666666666666" y="245" width="98.33333333333333" height="31" rx="3" fill="#52738f"/>
+<rect x="795.6666666666666" y="282" width="56.333333333333336" height="4" rx="2" fill="#a4bdd1"/>
+<rect x="562" y="302" width="337" height="26" rx="4" fill="#29425b"/>
+<text x="730.5" y="318" fill="#d1e2f0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" text-anchor="middle">STORY / CTA</text>
+<rect x="562" y="330" width="337" height="8" rx="2" fill="#334d66"/>
+<text x="730.5" y="379" fill="#edf3fa" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Desktop</text>
+<text x="730.5" y="398" fill="#a9bed1" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">Fluid, balanced grid</text>
+</svg>

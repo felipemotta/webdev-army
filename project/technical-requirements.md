@@ -1,0 +1,11 @@
+# Technical requirements (owner + architect)
+- Existing stack, versions, repository and migration constraints:
+- Hosting/domain/CDN/provider, static-only or server/runtime support:
+- Budget (build, monthly operations, maintenance), expected traffic and load:
+- Data, authentication, APIs, integrations, persistence, caching, freshness:
+- Target devices/browsers, connection profiles and regions:
+- SEO, locale, CMS/editor needs, offline/PWA requirements:
+- Performance targets: field LCP/INP/CLS; lab, transfer, JS, server and motion budgets as applicable:
+- Security, legal, privacy, licensing, data residency constraints (link data-inventory):
+- Skills/team maintenance, support/EOL requirements, dependency restrictions:
+- Mandatory constraints vs. preferences, owner decisions and unknowns:

@@ -1,0 +1,7 @@
+---
+name: secure-web
+description: Threat-model the website and verify secure hosting and deployment configuration.
+---
+
+
+Classify static/public vs forms/API vs authenticated/commerce. Inventory assets, third parties, data, trust boundaries and abuse cases; select OWASP ASVS controls proportionate to risk. Prefer no backend, no tracking and no exposed secrets when feasible. Validate inputs server-side at trust boundaries, encode output, use parameterized queries, strong auth and authorization, secure session cookies, CSRF defenses, rate limits, restricted uploads and minimal logging where applicable. Avoid unsafe HTML, untrusted scripts, broad CORS and unrestricted redirects. Set a tested CSP, frame protections, MIME sniffing prevention and referrer policy as supported; check actual response headers. HSTS only after HTTPS and subdomain readiness. Review DNS records, certificate renewal, redirects, CDN/origin access and provider capabilities. Require least-privilege credentials, MFA, protected branches, scoped CI tokens, pinned actions/dependencies, dependency and secret scanning, secure preview deployment and rollback. Inspect external services and data transfers. Test only local or explicitly authorized staging. Never make DNS/production changes or run offensive scans without authorization. Record threat, severity, mitigation, evidence and residual risks; high/critical findings block release.
