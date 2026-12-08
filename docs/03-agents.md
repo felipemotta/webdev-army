@@ -5,8 +5,8 @@
 | Command | [Orchestrator](../agents/orchestrator.md) | Routing, context, decisions, integration, quality gates and owner communication |
 | Strategy | [Product Manager / Owner](../agents/product_manager.md) | Business outcomes, priorities, measurable acceptance criteria |
 | Strategy | [Brand Manager](../agents/brand_manager.md) | Challenge positioning, differentiation, visual and verbal identity |
-| Strategy | [Growth & SEO](../agents/growth_seo.md) | Discoverability, conversion and measurement |
-| Experience | [UX/UI Designer](../agents/ux_ui_designer.md) | Information architecture, page sections, responsive design |
+| Strategy | [Growth & SEO](../agents/growth_seo.md) | Technical and content SEO, sitemap, international search, conversion and measurement |
+| Experience | [UX/UI Designer](../agents/ux_ui_designer.md) | Premium brand-led sections, viewport composition, scroll-linked motion, information architecture |
 | Experience | [Content & Localization](../agents/content_localization.md) | Authentic copy, content accuracy, multilingual experience |
 | Experience | [Accessibility](../agents/accessibility.md) | Inclusive interaction, WCAG target and evidence |
 | Engineering | [Software Architect](../agents/software_architect.md) | Evidence-driven language, rendering, framework and architecture decisions |

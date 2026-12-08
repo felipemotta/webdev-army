@@ -7,3 +7,6 @@ The upstream ub-mode skill retains its [MIT license](../.agents/skills/ub-mode/L
 ---
 
 [Main README](../README.md) · [All chapters](README.md)
+
+## Additional primary references
+See [premium experience](20-premium-experience.md) and [site architecture/SEO](21-site-architecture-seo.md) for the Apple HIG, MDN and Search Central source links.

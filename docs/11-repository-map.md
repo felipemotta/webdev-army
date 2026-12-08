@@ -8,11 +8,11 @@ webdev-army/
 ├── agents/                       # Canonical 16 roles + orchestrator
 ├── .claude/
 │   ├── agents/                   # 16 Markdown adapters
-│   └── skills/                   # 10 discovery wrappers
+│   └── skills/                   # 14 discovery wrappers
 ├── .codex/
 │   ├── config.toml                # Default concurrency
 │   └── agents/                   # 16 native TOML adapters
-├── .agents/skills/               # 10 reusable skills
+├── .agents/skills/               # 14 reusable skills
 │   ├── ub-mode/                  # Original pinned Uncle Bob skill + license
 │   ├── website-strategy/
 │   ├── responsive-design/
@@ -22,6 +22,10 @@ webdev-army/
 │   ├── secure-web/
 │   ├── legal-compliance/
 │   ├── release-assurance/
+│   ├── premium-web-experience/   # Viewport-aware product and editorial design
+│   ├── advanced-web-motion/       # Scroll, hologram, page transitions
+│   ├── site-architecture/          # Route, footer and legal navigation
+│   ├── technical-seo/              # Search visibility and verification
 │   └── technology-intelligence/  # Stack selection and benchmarking
 │       ├── SKILL.md
 │       └── references/           # Seven technology catalogues / protocols
@@ -38,10 +42,13 @@ webdev-army/
 │   ├── technical-requirements.md  # Constraints, runtime and budgets
 │   ├── experience-requirements.md # UI and motion expectations
 │   ├── technology-decision-template.md # Weighted ADR and evidence
+│   ├── site-map.md               # Route and legal navigation contract
+│   ├── motion-spec.md            # Motion storyboard and acceptance
+│   ├── seo-plan.md               # Search strategy and route indexability
 │   ├── adr-template.md           # Architecture decision record
 │   ├── evidence-template.md      # Verification evidence format
 │   └── start-prompt.md           # Session entry prompt
-├── examples/                    # Three runnable references and prompts
+├── examples/                    # Four runnable references and prompts
 ├── scripts/
 │   ├── install.py                # Non-overwriting kit installer
 │   └── validate.py               # Optional kit structure validation

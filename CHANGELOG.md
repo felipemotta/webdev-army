@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 — Experience and discovery
+
+- Four canonical skills and Claude wrappers: premium viewport UX, advanced motion, site architecture, technical SEO.
+- Integrates new requirements into existing specialists, orchestration, quality gates and project templates.
+- Upgrades reference demos and adds a scroll-linked product story with original artwork, holographic interaction, page navigation and legal examples.
+- No new runtime dependency, GitHub Actions or documentation generator.
+
 ## 1.0.0 — Initial release
 
 - Extracts every existing specialist instruction into `agents/`, with a shared root orchestrator.

@@ -1,0 +1,4 @@
+# TEMPLATE ONLY; verify actual hostname and launch policy before use.
+User-agent: *
+Allow: /
+Sitemap: https://example.invalid/sitemap.xml

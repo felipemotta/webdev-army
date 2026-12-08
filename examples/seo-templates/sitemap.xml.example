@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TEMPLATE ONLY: replace reserved domain and include only actual indexable canonical URLs. Never publish this as-is. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://example.invalid/</loc></url><url><loc>https://example.invalid/products/</loc></url><url><loc>https://example.invalid/products/?page=2</loc></url></urlset>

@@ -39,3 +39,6 @@ These ranges and arrangements are illustrative defaults; actual breakpoints foll
 ---
 
 [Main README](../README.md) · [All chapters](README.md)
+
+## Premium viewport-aware experience
+See [premium experience and motion](20-premium-experience.md). Use minimum viewport height for selected narrative sections, fluid gutters and wider visual canvases; legal and content-heavy pages grow naturally. Avoid nested portrait padding and mandatory snap.

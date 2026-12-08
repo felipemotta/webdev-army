@@ -39,3 +39,8 @@ Each chapter is a standalone Markdown page. Edit it directly; nothing needs to b
 - [Motion levels](motion-levels.svg)
 - [Animated motion demonstration](motion-preview.gif)
 - [Website stack examples](website-stack-examples.svg)
+
+## Experience upgrade
+- [Premium experience and motion](20-premium-experience.md)
+- [Site architecture, legal routes and SEO](21-site-architecture-seo.md)
+- [Upgrade verification](22-upgrade-verification.md)

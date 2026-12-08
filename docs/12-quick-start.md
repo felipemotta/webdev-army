@@ -11,8 +11,8 @@ git commit -m "Initialize WebDev Army"
 git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/webdev-army.git
 git push -u origin main
-git tag v1.0.0
-git push origin v1.0.0
+git tag v1.1.0
+git push origin v1.1.0
 ```
 
 If the repository already exists, do not reinitialize it or recreate an existing tag; commit the reviewed upgrade on a branch instead.
@@ -39,6 +39,8 @@ Complete the following files in the website repository. Mark unknowns honestly; 
 | [project/data-inventory.md](../project/data-inventory.md) | Markets, hosting, vendors, data flows, processing and retention |
 | [project/technical-requirements.md](../project/technical-requirements.md) | Existing stack, hosting, traffic, budget and technical constraints |
 | [project/experience-requirements.md](../project/experience-requirements.md) | Visual references, interactions, animation complexity and fallbacks |
+
+The orchestrator co-authors [site map](../project/site-map.md), [SEO plan](../project/seo-plan.md) and [motion storyboard](../project/motion-spec.md) for new sites or significant redesigns.
 
 ### 4. Start the orchestrator
 
