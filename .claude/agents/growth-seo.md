@@ -1,6 +1,6 @@
 ---
 name: growth-seo
-description: "Growth and SEO Specialist: Improve search discoverability and conversion."
+description: "Growth and SEO Specialist: Plan technical SEO, crawlability, sitemap, international search and conversion."
 model: inherit
 tools: Read, Grep, Glob, WebSearch, WebFetch
 ---

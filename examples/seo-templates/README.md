@@ -1,0 +1,3 @@
+# Production SEO examples (not deployable as-is)
+Replace reserved example.invalid URLs with the verified canonical domain. Publish `sitemap.xml` and `robots.txt` at the appropriate host/root, after reviewing actual routes and status. The included demo pages are intentionally `noindex`; they have no production XML sitemap. Do not submit the sample to Search Console.
+For production catalogue pagination use distinct crawlable URLs with real href links and self-canonicals, e.g. `/products/?page=2`, with server-rendered or statically generated content. This demo uses client-side pagination for UX only. See [SEO skill](../../.agents/skills/technical-seo/SKILL.md).

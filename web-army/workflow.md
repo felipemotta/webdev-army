@@ -22,3 +22,6 @@ Target four concurrent workers (Codex config; Claude instruction-level policy), 
 
 ## Engine routing
 The root reads `agents/orchestrator.md`; delegate through the active host only. Canonical IDs and native mappings are in `agents/README.md`. If adapters or required tools are unavailable, record the missing capability; use transparently simulated role passes only when appropriate. For comparative experiments use `web-army/engine-comparison.md`.
+
+## Experience and SEO deliverables
+For new sites and redesigns, DISCOVERY creates search intent and site-map with applicable legal routes. DESIGN creates section sizing/gutters and motion storyboard, SEO route matrix and render strategy; BUILD verifies representative viewport and scroll/pagination behavior in increments; VERIFY checks G2/G3/G6/G8/G9/G10 against actual evidence, not just screenshots. Use the four new canonical skills and project templates.

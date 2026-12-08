@@ -9,3 +9,10 @@
 - Technology catalogue: `.agents/skills/technology-intelligence/references/` contains official-documentation starting points, not verified current releases. Consult current sources and record access dates, versions, licenses, compatibility and advisories during each consequential decision.
 
 - Claude Code adapters: https://code.claude.com/docs/en/sub-agents ; skill discovery: https://code.claude.com/docs/en/skills ; project instructions and imports: https://code.claude.com/docs/en/memory . Verify installed runtime.
+
+## Experience and SEO primary guidance
+- Apple HIG: https://developer.apple.com/design/human-interface-guidelines/design-principles ; https://developer.apple.com/design/human-interface-guidelines/layout ; https://developer.apple.com/design/human-interface-guidelines/motion ; https://developer.apple.com/design/human-interface-guidelines/accessibility (native-app principles adapted to web, not an official web skill).
+- Apple product experience reference: https://www.apple.com/chde/macbook-neo/ (public content inspected; exact motion implementation not verified).
+- MDN: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations ; https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length .
+- Search Central: https://developers.google.com/search/docs/fundamentals/seo-starter-guide ; https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading ; https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap ; https://developers.google.com/search/docs/specialty/international/localized-versions .
+- FDPIC: https://www.edoeb.admin.ch/en/factsheet-cookies . Recheck legal and technical sources when applied.

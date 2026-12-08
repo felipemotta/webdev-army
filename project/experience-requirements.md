@@ -9,3 +9,7 @@
 - Device/browser acceptance examples, screenshots or prototype references:
 - Mandatory vs optional visual features; performance trade-offs owner will accept:
 - Unknowns and approvals:
+
+- Viewport contract per section: immersive/content-driven, min-height policy, actual header offset, safe-area/gutter, visual max width, text measure, short landscape fallback.
+- Portrait/tablet space usage, actual screenshot dimensions and long translation/zoom behavior:
+- Link `site-map.md`, `motion-spec.md` and `seo-plan.md`.

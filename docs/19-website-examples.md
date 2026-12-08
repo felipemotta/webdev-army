@@ -8,7 +8,7 @@ These are fictional reference implementations authored for this kit, with the co
 
 ![Forma Studio desktop](example-01-studio.png)
 
-**Intent:** A premium creative studio that turns visitors into potential clients. Sections: hero, selected work, approach and contact. Sticky navigation, mobile menu and gentle scroll reveals.
+**Intent:** A premium creative studio that turns visitors into potential clients. Sections: hero, selected work, approach and contact. Sticky navigation, mobile menu and gentle scroll reveals, viewport-aware hero and legal footer.
 
 [Implementation prompt](../examples/01-studio/PROMPT.md) · [HTML source](../examples/01-studio/index.html) · [Mobile screenshot](example-01-studio-mobile.png)
 
@@ -16,7 +16,7 @@ These are fictional reference implementations authored for this kit, with the co
 
 ![Still Objects desktop](example-02-catalogue.png)
 
-**Intent:** A browsable lifestyle product collection. Single-page experience with category filters, search, 15 fictional products and six products per page. The catalogue displays results, disables boundary buttons, and resets pagination when filters change.
+**Intent:** A browsable lifestyle product collection. Single-page experience with category filters, search, 15 fictional products and six products per page. The catalogue displays results, disables boundary buttons, and resets pagination when filters change. Pointer-responsive holographic surfaces and short page animations demonstrate optional enhanced motion.
 
 ![Actual catalogue pagination](example-catalogue-pagination.png)
 
@@ -30,9 +30,21 @@ These are fictional reference implementations authored for this kit, with the co
 
 [Implementation prompt](../examples/03-artist/PROMPT.md) · [HTML source](../examples/03-artist/index.html) · [Mobile screenshot](example-03-artist-mobile.png)
 
+## 04 · Vela
+
+![Vela desktop](example-04-product-story.png)
+
+**Intent:** An original product concept with a viewport-height hero, native-scroll sticky stage and progress-linked product transform, three narrative chapters and short-landscape/reduced-motion fallback.
+
+![Scroll stage](example-04-product-story-scroll.png)
+
+[Prompt](../examples/04-product-story/PROMPT.md) · [Source](../examples/04-product-story/index.html) · [Mobile](example-04-product-story-mobile.png)
+
+All four examples link a grouped legal footer and [HTML site map](../examples/site-map.html). [Holographic catalogue preview](example-catalogue-hologram.png). For production, see [SEO templates](../examples/seo-templates/README.md).
+
 ## Run locally
 
-Clone or download the repository. Open `examples/01-studio/index.html`, `examples/02-catalogue/index.html` or `examples/03-artist/index.html` in a browser. Preserve `examples/shared.css` and `examples/shared.js` alongside the example folders. No installation or build is needed. You may also use a local static server if your browser restricts local files. The main repository does not require Python or GitHub Actions to display these examples.
+Clone or download the repository. Open `examples/01-studio/index.html`, `examples/02-catalogue/index.html` `examples/03-artist/index.html` or `examples/04-product-story/index.html` in a browser. Preserve `examples/shared.css` and `examples/shared.js` alongside the example folders. No installation or build is needed. You may also use a local static server if your browser restricts local files. The main repository does not require Python or GitHub Actions to display these examples.
 
 ## Reproduce with your agent army
 
@@ -42,7 +54,4 @@ Clone or download the repository. Open `examples/01-studio/index.html`, `example
 4. For a controlled comparison, use the same prompt, baseline, budget and acceptance criteria with the other engine. See the [engine comparison protocol](18-engine-comparison.md).
 
 ## Verification status
-
-The included reference implementations were rendered in Chromium with their local CSS and JavaScript inlined in a test harness (direct file and localhost navigation was blocked by the test environment). The harness checked no horizontal overflow at widths 320, 375, 768, 1024 and 1440 px, mobile menu opening and Escape dismissal, catalogue pagination including last page, category filters, combined search, empty state, and no JavaScript page errors. Screenshots were captured with reduced motion enabled. This is a limited smoke test, not a full accessibility, security, performance or ub-mode audit. Native file loading, animation quality in motion, cross-browser behavior and native multi-agent execution still require validation.
-
-The examples are intentionally small; they do not bypass the army's normal quality gates for actual website releases.
+See [upgrade verification](22-upgrade-verification.md) for the actual checks, scope and remaining work. Reference implementations are not native multi-agent execution results or production-ready websites.

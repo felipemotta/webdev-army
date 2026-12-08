@@ -33,3 +33,6 @@ If consent is legally required, verify no premature activation, meaningful rejec
 ---
 
 [Main README](../README.md) · [All chapters](README.md)
+
+## Site navigation
+See [site architecture and SEO](21-site-architecture-seo.md) for legal route applicability and grouped footer. Demo copy is not production-ready legal advice.

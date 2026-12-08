@@ -25,3 +25,6 @@ UX defines the purpose of each interaction and its mobile, lower-end device and 
 ---
 
 [Main README](../README.md) · [All chapters](README.md) · [Technology overview](07a-technology-overview.md)
+
+## Runnable advanced interactions
+See [Vela](../examples/04-product-story/PROMPT.md) for scroll-linked product motion and [Still Objects](../examples/02-catalogue/PROMPT.md) for holographic cards and pagination transitions. Apply [advanced motion skill](../.agents/skills/advanced-web-motion/SKILL.md).

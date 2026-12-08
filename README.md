@@ -6,7 +6,7 @@
 
 **A brand- and platform-independent, orchestrated AI agency for the entire website lifecycle.**
 
-`16 specialists` · `10 reusable skills` · `11 release gates` · `1 orchestrator` · `v1.0.0`
+`16 specialists` · `14 reusable skills` · `11 release gates` · `1 orchestrator` · `v1.1.0`
 
 [Quick start](docs/12-quick-start.md) · [All documentation](docs/README.md) · [Changelog](CHANGELOG.md)
 
@@ -16,12 +16,20 @@
 
 ## 00 · Website examples — try the army
 
-Three fictional, runnable reference websites demonstrate different business intents, not a single template. Each comes with the prompt used as its implementation brief, source code and acceptance criteria.
+### Vela — scroll-driven product showcase
+
+[![Vela product experience](docs/example-04-product-story.png)](docs/19-website-examples.md#04--vela)
+
+Viewport-aware composition, original product illustration and a sticky product stage responding to the scroll position. [Watch the scroll sequence](docs/20-premium-experience.md). [Prompt](examples/04-product-story/PROMPT.md) · [Source](examples/04-product-story/index.html) · [Mobile](docs/example-04-product-story-mobile.png)
+
+**New:** holographic pointer-responsive catalogue cards, short page transitions, grouped legal footers, [HTML site map](examples/site-map.html) and [production SEO templates](examples/seo-templates/README.md).
+
+Four fictional, runnable reference websites demonstrate different business intents, not a single template. Each comes with the prompt used as its implementation brief, source code and acceptance criteria.
 
 | Creative studio | Product catalogue | Cinematic artist |
 | --- | --- | --- |
 | [![Forma studio](docs/example-01-studio.png)](docs/19-website-examples.md#01--forma-studio) | [![Still Objects](docs/example-02-catalogue.png)](docs/19-website-examples.md#02--still-objects) | [![Nocturne](docs/example-03-artist.png)](docs/19-website-examples.md#03--nocturne) |
-| One-page sections, mobile navigation and reveals | Search, category filters and working pagination | Dark art direction, ambient animation and storytelling |
+| One-page sections, mobile navigation and reveals | Search, category filters, holographic cards and animated pagination | Dark art direction, ambient animation and storytelling |
 | [Prompt](examples/01-studio/PROMPT.md) · [Source](examples/01-studio/index.html) | [Prompt](examples/02-catalogue/PROMPT.md) · [Source](examples/02-catalogue/index.html) | [Prompt](examples/03-artist/PROMPT.md) · [Source](examples/03-artist/index.html) |
 
 **[Explore the examples, mobile previews and testing instructions →](docs/19-website-examples.md)**
@@ -60,6 +68,8 @@ Keep reusable intelligence separate from each business's identity. Choose purpos
 | --- | --- |
 | [Brand-independent context](docs/05-brand-context.md) | Brand challenge and business context |
 | [Website design system](docs/06-website-design.md) | Sections, responsive layouts and performance targets |
+| [Premium web experience](docs/20-premium-experience.md) | Apple-informed, brand-neutral principles and motion patterns |
+| [Site architecture and SEO](docs/21-site-architecture-seo.md) | Professional navigation, legal routes and search visibility |
 
 ## 04 · Technology and animation intelligence
 
