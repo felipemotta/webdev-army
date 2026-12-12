@@ -1,8 +1,12 @@
 # Creative reference collection
 
+Start with four complete, original reference experiences. View the screenshots to compare visual styles, or run the sites locally to experience their motion and interactions.
+
 [Main README](../README.md) · [Gallery source](../examples/flagship/index.html)
 
-Open the gallery locally (GitHub renders the files as code). Original fictional brands, procedural digital art, independent layouts and working interactions. Reference inspiration: [Awwwards website gallery](https://www.awwwards.com/websites/) — editorial typography, immersive scenes, storytelling and interaction design; no copied site assets, code or layout. These are not award entries or production sites.
+## Explore the flagship collection
+
+Open `examples/flagship/index.html` locally in your browser (GitHub renders the files as code). No build or package installation is needed. Original fictional brands, procedural digital art, independent layouts and working interactions. Reference inspiration: [Awwwards website gallery](https://www.awwwards.com/websites/) — editorial typography, immersive scenes, storytelling and interaction design; no copied site assets, code or layout. These are not award entries or production sites.
 
 | Experience | Actual desktop | Actual mobile | Source / brief |
 |---|---|---|---|
@@ -11,7 +15,7 @@ Open the gallery locally (GitHub renders the files as code). Original fictional 
 | AFTERLIGHT | [Preview](flagship/afterlight.webp) | [Mobile](flagship/afterlight-mobile.webp) | [Source](../examples/flagship/afterlight/index.html) · [Brief](../examples/flagship/afterlight/PROMPT.md) |
 | signal/ | [Preview](flagship/signal.webp) | [Mobile](flagship/signal-mobile.webp) | [Source](../examples/flagship/signal/index.html) · [Brief](../examples/flagship/signal/PROMPT.md) |
 
-## Use as a benchmark
+## Reproduce or compare with the army
 For from-scratch Codex and Claude Code comparison, use the same reference brief, assets, budget and empty baseline. Do not supply the implementation source if the objective is independent generation. Evaluate G12 with real rendered evidence and separately apply all applicable engineering gates. See [engine comparison](18-engine-comparison.md).
 
 ## Legacy references

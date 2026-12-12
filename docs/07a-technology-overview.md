@@ -1,6 +1,10 @@
 # Technology & framework intelligence
 
+A technology stack is the set of languages, frameworks and tools used to build a website. The army chooses it based on the desired experience, maintenance needs and actual constraints, not popularity.
+
 **Choose the stack for the experience, not the experience for the stack.** The army is not tied to a particular language, UI framework or animation library. The [technology-intelligence skill](../.agents/skills/technology-intelligence/SKILL.md) is shared by the relevant specialists and activated for new sites, significant redesigns, migrations and material dependency/interaction changes. Small changes retain the approved stack.
+
+## How the decision is made
 
 ```mermaid
 flowchart TD

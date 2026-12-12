@@ -1,15 +1,24 @@
-# Creative reference collection
+# Website examples
 
-**Start here:** open [flagship/index.html](flagship/index.html) locally in a browser. No build or network dependencies. Each reference has an implementation brief, original local artwork and actual interactive behavior.
+Explore four original creative websites. Each has its own identity, local artwork and working interactions. Use them to understand what the army aims to deliver, or use the briefs to compare agent outputs.
 
-| Experience | Source | Brief |
-|---|---|---|
-| MONOLITH. | [Open](flagship/monolith/index.html) | [Architecture](flagship/monolith/PROMPT.md) |
-| phase® | [Open](flagship/phase/index.html) | [Product](flagship/phase/PROMPT.md) |
-| AFTERLIGHT | [Open](flagship/afterlight/index.html) | [Artist](flagship/afterlight/PROMPT.md) |
-| signal/ | [Open](flagship/signal/index.html) | [Technology](flagship/signal/PROMPT.md) |
+## Run the examples
 
-See [actual desktop and mobile screenshots](../docs/19-website-examples.md) and verification scope. These are fictional concepts, not live deployments.
+Open `examples/flagship/index.html` in your browser after cloning the repository. Keep the shared files and assets in place. No build or network dependency is required. GitHub shows the HTML source rather than a live site.
 
-## Legacy mechanics-only examples
-The earlier [Forma](01-studio/index.html), [Still Objects](02-catalogue/index.html), [Nocturne](03-artist/index.html) and [Vela](04-product-story/index.html) are kept for compatibility and isolated mechanics demonstrations; they are not creative quality targets. [SEO templates](seo-templates/README.md) remain available.
+| Experience | What it demonstrates | Source and brief |
+| --- | --- | --- |
+| MONOLITH. | Editorial architecture and interactive projects | [Source](flagship/monolith/index.html) · [Brief](flagship/monolith/PROMPT.md) |
+| phase® | Product storytelling and scroll motion | [Source](flagship/phase/index.html) · [Brief](flagship/phase/PROMPT.md) |
+| AFTERLIGHT | Artist identity and atmospheric storytelling | [Source](flagship/afterlight/index.html) · [Brief](flagship/afterlight/PROMPT.md) |
+| signal/ | Generative visual effects and interactive canvas | [Source](flagship/signal/index.html) · [Brief](flagship/signal/PROMPT.md) |
+
+[Desktop and mobile previews](../docs/19-website-examples.md) · [Verification](../docs/flagship/VERIFICATION.md) · [Asset provenance](flagship/ASSETS.md)
+
+## Legacy mechanics examples
+
+[Forma](01-studio/index.html), [Still Objects](02-catalogue/index.html), [Nocturne](03-artist/index.html) and [Vela](04-product-story/index.html) illustrate individual techniques. They remain for compatibility, not as creative quality targets. [SEO templates](seo-templates/README.md) are separate.
+
+All brands are fictional. These are reference implementations, not live businesses, independent agent results or production-ready sites.
+
+[Main README](../README.md)

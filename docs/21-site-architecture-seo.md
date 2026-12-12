@@ -1,5 +1,10 @@
 # Professional site architecture and search visibility
+
+A well-organized website helps visitors find the right page and helps search engines understand what is available. SEO (search engine optimization) starts with useful content and clear, crawlable navigation.
+
 The product, UX, SEO, architecture and legal roles share a route contract. The user-facing sitemap and machine-readable XML sitemap have distinct purposes.
+
+## Organize the pages
 
 ```mermaid
 flowchart TD
@@ -18,9 +23,11 @@ flowchart TD
 
 ![Demo site map](example-site-map.png)
 
-The legal pages are independently addressable and linked in every demo footer. They are clearly fictional and noindex. There is no tracking or consent-required storage in the supplied demo code; hosting can introduce additional processing. A real project requires jurisdiction-specific applicability, verified identity and data inventory before publishing legal copy. Cookies banners and terms are not automatically required.
+## Legal routes and demo limitations
 
-## SEO delivery
+The legacy examples have independently addressable fictional legal pages linked from their footers. Do not assume the flagship concepts include production legal routes. They are clearly fictional and noindex. There is no tracking or consent-required storage in the supplied demo code; hosting can introduce additional processing. A real project requires jurisdiction-specific applicability, verified identity and data inventory before publishing legal copy. Cookies banners and terms are not automatically required.
+
+## How to deliver search visibility
 | Phase | Evidence |
 | --- | --- |
 | Strategy | Audience/search intent, useful content, route matrix, conversion goal |

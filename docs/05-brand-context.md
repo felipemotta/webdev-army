@@ -1,5 +1,9 @@
 # Brand-independent context
 
+The same AI team can work on a music website, a professional portfolio or a product catalogue without giving them the same look. Each website has its own brand, business goals and data.
+
+## Keep the kit separate from the business
+
 ```mermaid
 flowchart TD
     K["Central WebDev Army<br/>Versioned agents · Skills · Gates"]
@@ -15,7 +19,7 @@ flowchart TD
 
 One central intelligence repository, one independent repository per business. Pin a reviewed kit version inside each website. Business-specific knowledge never flows back into the shared kit; only reviewed, generalized improvements do.
 
-### The Brand Manager challenges the brief
+## Questions the Brand Manager asks
 
 | Dimension | Question |
 | --- | --- |

@@ -1,12 +1,20 @@
-# Documentation maintenance
+# Writing and maintaining documentation
 
-Each chapter in this folder is an ordinary Markdown file and the authoritative detailed explanation for its topic. The [main README](../README.md) provides a short visual overview with direct links to the chapters. GitHub does not support native Markdown transclusion, so the links open separate pages rather than dynamically inserting their text.
+Good documentation helps someone decide what to do next. Start with the reader's goal, not the implementation detail.
 
-- Edit the chapter you want to change and commit it directly. No build, generator, action, manifest, or dependency is needed.
-- Add a new chapter by creating a Markdown file here and linking it from the main README and [documentation index](README.md).
-- Use relative links for local files and native fenced Mermaid blocks for diagrams. Keep visual assets in this folder.
-- Update the main README only when its overview or navigation needs to change.
+## Writing standard
 
----
+- Explain what a concept is, why it matters and how to use it before technical details.
+- Prefer short paragraphs, descriptive headings and one idea per section.
+- Define unfamiliar terms at first use. Keep exact commands, constraints, evidence and references where they matter.
+- Use tables for comparisons and diagrams for relationships, not decoration.
+- Distinguish examples, recommendations, requirements and verified results. Never imply that an unrun test passed.
+- Link to the authoritative technical policy instead of repeating it in several documents.
 
-[Main README](../README.md) · [All chapters](README.md)
+## Make a change
+
+Edit ordinary Markdown directly. No build, generator or GitHub Action is required. GitHub opens linked chapters separately; it does not transclude them automatically.
+
+When adding a page, link it from the [documentation index](README.md) and, when useful, the [main README](../README.md). Use relative links, native Mermaid diagrams, and descriptive image alt text. Keep historical verification records accurate.
+
+Before submitting, read the page as a newcomer, check links and run `python scripts/validate.py` from the repository root. See the [contribution guide](../CONTRIBUTING.md).

@@ -1,6 +1,10 @@
 # Platform-independent architecture
 
+You can use the same agent team in Codex or Claude Code. Small platform-specific adapters help each tool discover the shared roles; the actual instructions and quality standards stay in one place.
+
 One source of intelligence, multiple execution engines. The root session is the orchestrator; there are 19 delegated specialist roles. Both adapters read the same canonical instructions and skills, with no duplicated role intelligence or build step.
+
+## How the platforms share instructions
 
 ```mermaid
 flowchart TD
@@ -14,6 +18,8 @@ flowchart TD
     S --> W[Website project context and code]
 ```
 
+## Technical file mapping
+
 | Location | Responsibility |
 | --- | --- |
 | [AGENTS.md](../AGENTS.md) | Shared root entry and safety policy |
@@ -24,6 +30,8 @@ flowchart TD
 | `.claude/agents/` | Native Claude Code Markdown adapters |
 | `.claude/skills/` | Claude skill discovery wrappers |
 | [web-army/](../web-army/workflow.md) | Common workflow, gates, sources and evaluation |
+
+## Permissions and native discovery
 
 Role IDs are underscores in Codex and hyphens in Claude. See [mapping](../agents/README.md). The wrappers instruct the host to read shared files; they are not automatic native imports. `CLAUDE.md` uses Claude's documented `@AGENTS.md` import. Four concurrent workers is the shared orchestration target and Codex configuration; Claude scheduling is a prompt policy, not a hard limit. No model is pinned. Review tool permissions in each host; Claude read-only roles deliberately omit shell/edit tools, and the root can supply test evidence. Codex roles rely on the parent sandbox and scoped task policy. Neither prompt restrictions nor tool lists alone certify isolation.
 

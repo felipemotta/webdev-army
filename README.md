@@ -1,77 +1,116 @@
 <div align="center">
 
 # WEBDEV ARMY
-### AGENTIC CREATIVE STUDIO
+
+### Agentic Creative Studio
+
 **Engineering precision. Artistic freedom. Intelligent execution.**
 
-`19 specialists` · `22 reusable skills` · `12 release gates` · `v2.0.0`
+19 specialists · 22 skills · 12 quality gates · v2.1.1
 
-[Quick start](docs/12-quick-start.md) · [Creative workflow](web-army/creative-workflow.md) · [Documentation](docs/README.md) · [Changelog](CHANGELOG.md)
+[What it is](#what-it-is--examples) · [How to use it](#how-to-use-it) · [How to contribute](#how-to-contribute) · [Documentation](#documentation)
 
 </div>
 
----
+## What it is & examples
 
-## 01 · The creative collection
+WebDev Army is a reusable team of AI specialists that helps you design, build, improve and maintain websites. Instead of asking one AI to do everything, a lead agent coordinates the right experts for the job: from business strategy and art direction to development, testing and security.
 
-Four original, runnable reference websites with individual art direction, cinematic motion and real interactions. The images below are actual browser captures, not design mockups. Clone the repo and open [the gallery source](examples/flagship/index.html) locally to experience the motion; GitHub displays source code, not the running website.
+Use it with **Codex or Claude Code** on new or existing websites. It is independent of your brand and technology stack; you keep control of important decisions and publication.
 
-### MONOLITH. — Architectural practice
-[![Monolith desktop](docs/flagship/monolith.webp)](examples/flagship/monolith/index.html)
-Oversized editorial typography, original architectural renderings, masked reveal and interactive project studies. [Source](examples/flagship/monolith/index.html) · [Mobile](docs/flagship/monolith-mobile.webp) · [Brief](examples/flagship/monolith/PROMPT.md)
+| What matters | How the army helps |
+| --- | --- |
+| Distinctive experiences | Art direction, cinematic motion and responsive design |
+| Maintainable websites | Reusable components, clean code and incremental testing |
+| Efficient delivery | Select only the relevant specialists; reuse proven patterns |
+| Confidence before launch | Evidence-based reviews of usability, performance, security and more |
 
-### phase® — Product experience
-[![Phase desktop](docs/flagship/phase.webp)](examples/flagship/phase/index.html)
-Full-viewport product reveal, sticky scroll story, material detail and a working frequency visualization. [Source](examples/flagship/phase/index.html) · [Mobile](docs/flagship/phase-mobile.webp) · [Brief](examples/flagship/phase/PROMPT.md)
+### See what you can aim for
 
-### AFTERLIGHT — Visual album
-[![Afterlight desktop](docs/flagship/afterlight.webp)](examples/flagship/afterlight/index.html)
-Original cinematic landscape, kinetic typography, visual album artwork and expandable narrative chapters. [Source](examples/flagship/afterlight/index.html) · [Mobile](docs/flagship/afterlight-mobile.webp) · [Brief](examples/flagship/afterlight/PROMPT.md)
+Four original, runnable reference websites demonstrate different creative directions. The previews are actual browser screenshots.
 
-### signal/ — Technology studio
-[![Signal desktop](docs/flagship/signal.webp)](examples/flagship/signal/index.html)
-Luminous original generative artwork and an interactive canvas field with density and pause controls. [Source](examples/flagship/signal/index.html) · [Mobile](docs/flagship/signal-mobile.webp) · [Brief](examples/flagship/signal/PROMPT.md)
+| MONOLITH. — Architecture | phase® — Product |
+| --- | --- |
+| [![MONOLITH desktop](docs/flagship/monolith.webp)](examples/flagship/monolith/index.html) | [![phase desktop](docs/flagship/phase.webp)](examples/flagship/phase/index.html) |
+| Editorial typography, masked reveals and interactive project studies. | Cinematic scroll storytelling and interactive frequency visualization. |
+| [Mobile](docs/flagship/monolith-mobile.webp) · [Brief](examples/flagship/monolith/PROMPT.md) | [Mobile](docs/flagship/phase-mobile.webp) · [Brief](examples/flagship/phase/PROMPT.md) |
+| **AFTERLIGHT — Artist** | **signal/ — Technology** |
+| [![AFTERLIGHT desktop](docs/flagship/afterlight.webp)](examples/flagship/afterlight/index.html) | [![signal desktop](docs/flagship/signal.webp)](examples/flagship/signal/index.html) |
+| Atmospheric landscapes, kinetic typography and narrative chapters. | Generative artwork and an interactive canvas with optical controls. |
+| [Mobile](docs/flagship/afterlight-mobile.webp) · [Brief](examples/flagship/afterlight/PROMPT.md) | [Mobile](docs/flagship/signal-mobile.webp) · [Brief](examples/flagship/signal/PROMPT.md) |
 
-**[Explore the collection, test scope and reproduction instructions →](docs/19-website-examples.md)**
+Clone or download this repository, then open `examples/flagship/index.html` in your browser to see the interactions. No build or package installation is needed for these examples. GitHub links show source files, not live websites.
 
-The reference sites are fictional, offline-friendly, noindex and dependency-free. They are not native agent execution results, live businesses or award-winning sites. The earlier mechanics-only examples remain available as legacy references.
+[Explore all examples](docs/19-website-examples.md) · [What has been tested](docs/flagship/VERIFICATION.md)
 
----
+These fictional references illustrate the intended creative standard; they are not award winners, production-ready sites or independent native-agent results.
 
-## 02 · Creative intelligence + engineering discipline
+## How to use it
 
-```mermaid
-flowchart TD
-    O[Orchestrator] --> C[Creative direction]
-    O --> E[Engineering]
-    O --> Q[Assurance]
-    C --> C1[Creative director / Motion designer / UX / Brand]
-    E --> E1[Architect / Creative developer / Developer / Tester]
-    Q --> Q1[Accessibility / Performance / Security / SEO / Legal / Review]
-    C1 --> P[Prototype the hardest scene]
-    E1 --> P
-    P --> B[Build maintainable sections and components]
-    B --> V[Browser critique and motion evaluation]
-    Q1 --> V
-    V -->|Targeted repair| B
-    V -->|Evidence passes| R[Release candidate / Owner approval]
+**1. Get the kit.** Install Git, Python 3.11+ (for the optional installer) and either Codex or Claude Code. Clone the repository and validate it:
+
+```bash
+git clone https://github.com/felipemotta/webdev-army.git
+cd webdev-army
+python scripts/validate.py
 ```
 
-| Explore | Capability |
-|---|---|
-| [Mission](docs/01-mission.md) · [Architecture](docs/02-architecture.md) · [Agents](docs/03-agents.md) | Brand-independent specialist orchestration |
-| [Creative workflow](web-army/creative-workflow.md) · [Creative studio](docs/23-creative-studio.md) | Concept exploration, art direction, visual iteration |
-| [Creative library](creative-library/README.md) · [Reference stacks](web-army/reference-stacks.md) | Reusable motion primitives and technology intelligence |
-| [G12 creative rubric](evaluation/creative-rubric.md) · [Benchmark briefs](evaluation/benchmark-briefs/README.md) | Evidence-based creative review and engine comparison |
-| [Delivery workflow](docs/04-delivery-workflow.md) · [Quality gates](docs/10-definition-of-done.md) | Embedded tests, ub-mode, independent assurance |
-| [Premium experience](docs/20-premium-experience.md) · [SEO](docs/21-site-architecture-seo.md) | Responsive sections, accessible motion and discovery |
-| [Security](docs/08-security-networking.md) · [Legal](docs/09-legal-compliance.md) | Secure engineering and applicable legal requirements |
+**2. Add it to your website project.** Create or select a separate website folder. From the kit repository, run (replace the example path):
 
-## 03 · Use the army
+```bash
+python scripts/install.py ../my-website
+```
 
-Install the shared kit into a separate website repository. Keep business-specific context in `project/`; choose only the necessary specialists. Compare actual native runs on identical briefs and budgets rather than claiming independence from simulated role passes.
+The installer adds the shared agent instructions and project templates. It preserves existing project files and reports conflicting kit files for manual review. It does not deploy a website.
 
-- [Quick start](docs/12-quick-start.md) and [repository map](docs/11-repository-map.md)
-- [Platform independence](docs/17-platform-independence.md) and [engine comparison](docs/18-engine-comparison.md)
-- [Operating boundaries](docs/14-operating-boundaries.md), [continuous improvement](docs/13-continuous-improvement.md), [source register](docs/16-references.md)
-- [All chapters](docs/README.md)
+**3. Describe your goal.** Open the website folder in Codex or Claude Code. Review the tool permissions and complete the [business brief](project/brief.md) and [brand context](project/brand.md), or ask the orchestrator to help you define them. Then give it a task such as:
+
+```text
+Act as my WebDev Army orchestrator. Read AGENTS.md and follow the shared workflow.
+Create a cinematic portfolio for an architecture studio.
+Prioritize mobile usability, distinctive art direction and maintainable code.
+Show the proposed creative direction before building. Report actual test evidence.
+Do not publish without my approval.
+```
+
+**4. Review and iterate.** The orchestrator selects specialists, proposes a direction, builds in small steps and checks the result. You approve significant decisions and any publication.
+
+```mermaid
+flowchart LR
+    A[Your goal] --> B[Orchestrator]
+    B --> C[Strategy and design]
+    C --> D[Prototype and build]
+    D --> E[Test and review]
+    E -->|Refine| D
+    E --> F[Your approval]
+```
+
+[Detailed quick start](docs/12-quick-start.md) · [Check native agent discovery](docs/17-platform-independence.md) · [Full start prompt](project/start-prompt.md)
+
+## How to contribute
+
+Help make the army more useful, creative or reliable. Contributions can be documentation fixes, better prompts and skills, reusable motion components, test improvements or new reference experiences.
+
+1. Open an [issue](https://github.com/felipemotta/webdev-army/issues) to explain the problem or opportunity.
+2. Fork the repository and create a focused branch.
+3. Make the change, run relevant checks and document what you actually verified.
+4. Open a pull request with a clear summary, evidence and remaining limitations.
+
+Read the [contribution guide](CONTRIBUTING.md) for file ownership, visual examples, tests and licensing notes. Keep private project data and copied third-party assets out of contributions.
+
+## Documentation
+
+Start with the pages relevant to your goal; technical detail stays in the dedicated chapters.
+
+| I want to… | Read |
+| --- | --- |
+| Understand the concept | [Mission](docs/01-mission.md) · [Architecture](docs/02-architecture.md) · [Specialist roles](docs/03-agents.md) |
+| Set up and run the army | [Quick start](docs/12-quick-start.md) · [Codex and Claude Code](docs/17-platform-independence.md) |
+| Create beautiful websites | [Creative studio](docs/23-creative-studio.md) · [Website design](docs/06-website-design.md) · [Motion](docs/20-premium-experience.md) · [Component library](creative-library/README.md) |
+| Choose technologies | [Technology guide](docs/07a-technology-overview.md) · [Reference stacks](web-army/reference-stacks.md) |
+| Deliver reliable software | [Delivery workflow](docs/04-delivery-workflow.md) · [Quality gates](docs/10-definition-of-done.md) · [Security](docs/08-security-networking.md) · [Legal](docs/09-legal-compliance.md) · [SEO](docs/21-site-architecture-seo.md) |
+| Improve the kit | [Repository map](docs/11-repository-map.md) · [Contribution guide](CONTRIBUTING.md) · [Engine comparison](docs/18-engine-comparison.md) |
+
+[Complete documentation index](docs/README.md) · [Changelog](CHANGELOG.md) · [Operating boundaries](docs/14-operating-boundaries.md)
+
+> WebDev Army is a versioned set of instructions, skills, examples and policies, not a hosted service. Actual delegation, tests and permissions depend on the execution environment. AI reviews do not replace qualified legal advice or owner approval.

@@ -1,6 +1,8 @@
 # Website design system
 
-### Purpose-led sections
+A good website makes it clear what visitors should understand or do next. Design the page around that journey, then adapt the composition to the screen and the brand.
+
+## Choose sections for a reason
 
 The site is composed of sections with a specific user or business outcome, not a fixed template. Choose only sections that support the intended journey.
 
@@ -15,7 +17,7 @@ The site is composed of sections with a specific user or business outcome, not a
 | Contact / conversion | Turn interest into a clear next step |
 | Footer | Essential navigation, social channels and applicable legal links |
 
-### Responsive by design
+## Design for different screens
 
 ![Illustrative responsive website sections on mobile, tablet and desktop](responsive-layout.svg)
 
@@ -28,7 +30,7 @@ These ranges and arrangements are illustrative defaults; actual breakpoints foll
 
 **Verification matrix:** 320, 375, 390, 768, 1024, 1440 and 1920 CSS px; portrait and landscape; 200% zoom and 320 CSS px reflow where applicable; Chromium, Firefox and WebKit when available. Save representative screenshots and verify keyboard, focus, touch, long translations, no overflow and conversion journeys. Target [WCAG 2.2 AA](https://www.w3.org/TR/WCAG22/). See [responsive design skill](../.agents/skills/responsive-design/SKILL.md).
 
-### Performance targets
+## Technical performance targets
 
 | LCP — Loading | INP — Responsiveness | CLS — Stability |
 | :---: | :---: | :---: |

@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.1.1 — Clearer documentation and contribution guide
+
+- Restructures the main README around what WebDev Army is, examples, usage, contributions and documentation.
+- Adds a contribution guide and a reader-oriented documentation index.
+- Improves supporting README files and chapter introductions while retaining technical guidance and historical evidence.
+- Aligns version metadata. No changes to agents, skills, quality gates, website behavior or assets.
+
+## 2.1.0 — Flagship Creative Collection
+
+- Adds four runnable creative experiences: MONOLITH., phase, AFTERLIGHT and signal/.
+- Adds original artwork, desktop/mobile screenshots and implementation briefs.
+- Retains earlier mechanics demos as legacy references and records Chromium smoke-test scope.
+
 ## 2.0.0 — Agentic Creative Studio
 
 - Three creative specialists, eight canonical skills and native adapters.

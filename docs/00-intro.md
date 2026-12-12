@@ -1,15 +1,15 @@
-<div align="center">
+# Introduction
 
-# WEBDEV ARMY
+WebDev Army is a reusable set of AI specialists that work together on websites. A lead agent coordinates the work, bringing in only the experts needed for your goal.
 
-### One mission. Multiple specialists. Better websites.
+## Why it exists
 
-**A brand-independent, orchestrated AI agency for the entire website lifecycle.**
+A single prompt can generate a website quickly, but it may overlook business goals, creative identity, maintainability or real testing. The army provides a structured way to address those concerns without forcing every task through the same process.
 
-`16 specialist agents` · `14 reusable skills` · `11 release gates` · `1 orchestrator` · `v1.1.0`
+## What you get
 
-[Documentation index](README.md) · [Architecture](02-architecture.md) · [Agents](03-agents.md) · [Workflow](04-delivery-workflow.md) · [Design](06-website-design.md) · [Technology](07a-technology-overview.md) · [Quality](10-definition-of-done.md) · [Quick start](12-quick-start.md)
+19 specialists, 22 reusable skills, 12 quality gates and one orchestrator. The shared instructions work with Codex and Claude Code; actual native delegation depends on the host. The kit also includes original reference sites, reusable motion patterns and project templates.
 
-</div>
+This is not a hosted website builder or automatic deployment service. You supply the business context and approve important decisions.
 
----
+[Get started](12-quick-start.md) · [See the examples](19-website-examples.md) · [Understand the architecture](02-architecture.md) · [All documentation](README.md)

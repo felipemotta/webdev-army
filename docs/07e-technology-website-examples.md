@@ -1,6 +1,10 @@
 # Example: four websites, four different needs
 
+A product catalogue and a cinematic artist website have different priorities. These illustrations show how technology choices can follow business needs; they are not measured benchmark results. For actual runnable designs, see the [flagship collection](19-website-examples.md).
+
 ![Four website wireframes and candidate stacks: product catalogue, cinematic artist website, professional portfolio and interactive application](website-stack-examples.svg)
+
+## Match the stack to the goal
 
 | Business objective | Illustrative candidate stack | Optimization priority |
 | --- | --- | --- |

@@ -1,5 +1,9 @@
 # The army
 
+The army contains 19 specialist roles and one lead orchestrator. Each role has a clear responsibility. A small website edit may need only a developer and tester; a redesign can involve creative, strategy and assurance specialists.
+
+## Who does what?
+
 | Division | Specialist | Primary accountability |
 | --- | --- | --- |
 | Command | [Orchestrator](../agents/orchestrator.md) | Routing, context, decisions, integration, quality gates and owner communication |
@@ -22,6 +26,8 @@
 | Legal | [EU Legal Auditor](../agents/eu_legal_auditor.md) | Applicable EU and member-state requirements |
 | Assurance | [Clean Code Reviewer](../agents/clean_code_reviewer.md) | Independent inspection against ub-mode and code quality evidence |
 | Assurance | [Release Quality Auditor](../agents/release_auditor.md) | Independent verification of release readiness and remaining risks |
+
+## Independent review
 
 The author of a change cannot independently approve that same change. If native independent agents are unavailable, the orchestrator must explicitly label sequential role passes as simulated, not independent assurance.
 

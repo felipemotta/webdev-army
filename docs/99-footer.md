@@ -1,9 +1,5 @@
----
-
-<div align="center">
-
-**WEBDEV ARMY**
+# WebDev Army
 
 Business intent → Specialist execution → Verified outcomes.
 
-</div>
+[Main README](../README.md) · [Documentation](README.md) · [Contribute](../CONTRIBUTING.md)

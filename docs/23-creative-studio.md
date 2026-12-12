@@ -1,7 +1,34 @@
-# Agentic Creative Studio 2.0
-[Main README](../README.md) · [Creative workflow](../web-army/creative-workflow.md) · [G12](../evaluation/creative-rubric.md)
+# Creative studio
 
-Use original art direction, motion design and creative development selectively; keep a small active team. Explore directions before implementation, validate the difficult scene, build reusable primitives and independently critique actual output. Existing security, SEO, legal, accessibility and clean code gates remain unchanged. No production pushes or deployment without owner authorization.
+A website can be technically correct and still feel generic. The creative studio adds dedicated artistic expertise to the army, while keeping the same engineering standards.
 
-## Getting started
-Complete project/creative-direction.md, visual-references.md and asset-manifest.md in the website repository. Use the existing start prompt. Choose a reference stack, run actual browser tests and record G12 evidence. Open the [primitive library](../creative-library/README.md) or the [new flagship reference collection](19-website-examples.md) to study composition and interaction. The separate benchmark briefs remain controlled evaluation inputs. Native host discovery, full visual audits, performance profiling and production readiness must be verified separately.
+## Who does what?
+
+| Role | Responsibility |
+| --- | --- |
+| Creative Director | Defines the visual concept, typography, imagery and emotional tone |
+| Motion Designer | Plans how scenes move, respond and transition |
+| Creative Developer | Builds maintainable, scoped visual effects and animations |
+| UX, brand and engineering specialists | Make the experience useful, recognizable, responsive and reliable |
+
+## How it works
+
+1. Understand the audience and intended experience; study references without copying assets or layouts.
+2. Explore distinct directions and approve the strongest concept.
+3. Prototype the hardest scene before building the whole site.
+4. Implement reusable components and test real browser behavior.
+5. Critique actual rendered output and refine weak sections in bounded iterations.
+
+Not every task needs the creative team or advanced animation. Use the simplest suitable technology and preserve reduced-motion and mobile alternatives.
+
+## Start a creative project
+
+Complete the [creative direction](../project/creative-direction.md), [visual references](../project/visual-references.md) and [asset manifest](../project/asset-manifest.md) when relevant. Use the [reference stacks](../web-army/reference-stacks.md), [component library](../creative-library/README.md) and [flagship examples](19-website-examples.md).
+
+## What counts as good?
+
+The [G12 creative rubric](../evaluation/creative-rubric.md) requires independent rendered evidence, not just an AI score. All applicable engineering, accessibility, security, legal, SEO and performance gates still apply. Owner approval is required for publication.
+
+The benchmark briefs are controlled evaluation inputs. Native host discovery, full visual audits, performance profiling and production readiness require separate verification.
+
+[Canonical creative workflow](../web-army/creative-workflow.md) · [All documentation](README.md)

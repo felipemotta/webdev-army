@@ -1,5 +1,9 @@
 # Delivery workflow
 
+Start with the outcome, agree on the approach, build in small steps and verify the result before asking the owner to approve publication. Simple tasks use a smaller workflow; complex tasks get more specialist attention.
+
+## Delivery at a glance
+
 ```mermaid
 flowchart TD
     I["01 · Intake<br/>Inspect context and classify risk"] --> D["02 · Discovery<br/>Business, brand and applicable obligations"]
@@ -15,6 +19,8 @@ flowchart TD
     O -->|No| W["Stop at release candidate"]
 ```
 
+## Choose the right level of effort
+
 | Request | Typical routing |
 | --- | --- |
 | Small copy or layout improvement | Product or UX as needed, developer, tester, scoped reviewer |
@@ -24,7 +30,7 @@ flowchart TD
 
 The orchestrator records a task ID, baseline, acceptance criteria, risk, file ownership, test plan and budget. Two unsuccessful repair attempts sharing the same premise trigger reassessment, not endless retries. See [orchestration workflow](../web-army/workflow.md).
 
-### Embedded testing and clean code
+## Embedded testing and clean code
 
 ```mermaid
 flowchart LR
@@ -37,6 +43,8 @@ flowchart LR
 Testing is part of development, not a phase postponed until the end. Where a failing test is impractical, document why and use an honest alternative verification method. Tests assert behavior rather than implementation details.
 
 All code changes follow Robert C. Martin's [ub-mode](https://github.com/unclebob/ub-mode), included unchanged under its upstream MIT license and pinned to commit [`3da62bf`](https://github.com/unclebob/ub-mode/tree/3da62bf3fcfd2034de41f30d920d2739e566171f). Authorization rules in this kit take precedence over upstream instructions to push or commit.
+
+### Technical checks
 
 | Tool | Purpose | Quality target |
 | --- | --- | --- |

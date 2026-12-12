@@ -1,71 +1,37 @@
 # Repository map
 
-```text
-webdev-army/
-├── README.md                     # Visual guide and chapter links
-├── AGENTS.md                     # Shared entry point
-├── CLAUDE.md                     # Imports AGENTS.md
-├── agents/                       # Canonical 19 roles + orchestrator
-├── .claude/
-│   ├── agents/                   # 19 Markdown adapters
-│   └── skills/                   # 22 discovery wrappers
-├── .codex/
-│   ├── config.toml                # Default concurrency
-│   └── agents/                   # 19 native TOML adapters
-├── .agents/skills/               # 22 reusable skills
-│   ├── ub-mode/                  # Original pinned Uncle Bob skill + license
-│   ├── website-strategy/
-│   ├── responsive-design/
-│   ├── content-localization/
-│   ├── clean-code-gates/
-│   ├── embedded-testing/
-│   ├── secure-web/
-│   ├── legal-compliance/
-│   ├── release-assurance/
-│   ├── premium-web-experience/   # Viewport-aware product and editorial design
-│   ├── advanced-web-motion/       # Scroll, hologram, page transitions
-│   ├── site-architecture/          # Route, footer and legal navigation
-│   ├── technical-seo/              # Search visibility and verification
-│   └── technology-intelligence/  # Stack selection and benchmarking
-│       ├── SKILL.md
-│       └── references/           # Seven technology catalogues / protocols
-├── web-army/
-│   ├── VERSION                    # Installed kit version
-│   ├── workflow.md               # Routing and lifecycle
-│   ├── gates.md                  # Canonical quality policy
-│   ├── sources.md                # Technical and legal source register
-│   └── engine-comparison.md      # Cross-engine evaluation protocol
-├── project/
-│   ├── brief.md                  # Business intent and scope
-│   ├── brand.md                  # Business-specific identity
-│   ├── data-inventory.md         # Markets, vendors and processing
-│   ├── technical-requirements.md  # Constraints, runtime and budgets
-│   ├── experience-requirements.md # UI and motion expectations
-│   ├── technology-decision-template.md # Weighted ADR and evidence
-│   ├── site-map.md               # Route and legal navigation contract
-│   ├── motion-spec.md            # Motion storyboard and acceptance
-│   ├── seo-plan.md               # Search strategy and route indexability
-│   ├── adr-template.md           # Architecture decision record
-│   ├── evidence-template.md      # Verification evidence format
-│   └── start-prompt.md           # Session entry prompt
-├── examples/                    # Four runnable references and prompts
-├── scripts/
-│   ├── install.py                # Non-overwriting kit installer
-│   └── validate.py               # Optional kit structure validation
-└── docs/
-    ├── README.md                 # Documentation index and maintenance guide
-    ├── 00-intro.md … 99-footer.md # Editable Markdown sections
-    ├── responsive-layout.svg      # Responsive design illustration
-    ├── motion-levels.svg          # Static animation guide
-    ├── motion-preview.gif         # Optional short animated illustration
-    ├── website-stack-examples.svg # Four visual website concepts
-    └── example-*.png             # Actual reference-site screenshots
-```
+Use this page to find the right place to change something. The central kit contains reusable intelligence; your website repository contains its own business context and implementation.
 
-The existing `web-army/` internal directory name remains unchanged for compatibility. The public-facing project name is **WebDev Army**.
+## Main folders
 
----
+| Location | What it contains |
+| --- | --- |
+| `AGENTS.md`, `CLAUDE.md` | Shared entry instructions and Claude import |
+| `agents/` | Orchestrator and 19 shared specialist roles |
+| `.agents/skills/` | 22 reusable skills, including pinned ub-mode |
+| `.codex/agents/`, `.claude/agents/` | Native adapters for the same specialist roles |
+| `.claude/skills/` | Discovery wrappers for shared skills |
+| `web-army/` | Workflow, gates, version, registry, references and comparison policy |
+| `project/` | Website-specific context templates |
+| `creative-library/` | Reusable creative primitives, contracts, demo and tests |
+| `evaluation/` | Creative rubric and controlled benchmark briefs |
+| `references/` | Creative reference starting points |
+| `examples/` | Flagship sites, legacy mechanics examples and SEO templates |
+| `scripts/` | Optional installer and structural validator |
+| `docs/` | Human-readable guides, diagrams and actual preview images |
 
-[Main README](../README.md) · [All chapters](README.md)
+## Where should I start?
 
-New directories: `creative-library/`, `evaluation/`, `references/`; see [creative studio](23-creative-studio.md).
+- New website: [quick start](12-quick-start.md), then [business brief](../project/brief.md) and [brand](../project/brand.md).
+- New skill or role: [agent mapping](../agents/README.md), shared skill folder and registry.
+- Creative work: [creative studio](23-creative-studio.md), [creative library](../creative-library/README.md) and [examples](19-website-examples.md).
+- Quality or policy: [workflow](../web-army/workflow.md) and [gates](../web-army/gates.md).
+- Documentation: [documentation index](README.md) and [writing guide](15-documentation-maintenance.md).
+
+## Project context
+
+The `project/` folder contains brief, brand, data inventory, technical and experience requirements, creative direction, references, asset manifest, site map, SEO plan, motion spec, architecture decision and evidence templates, and a start prompt. Keep actual website facts in the website repository. Do not put credentials or customer records in the kit.
+
+The internal folder name `web-army/` remains unchanged for compatibility.
+
+[Main README](../README.md) · [All documentation](README.md)

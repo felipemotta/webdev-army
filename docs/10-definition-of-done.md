@@ -1,5 +1,9 @@
 # Definition of done
 
+A quality gate is a check that must be supported by real evidence before release. Not every gate applies to every task. Missing evidence is a blocker, not permission to claim success.
+
+## The 12 release gates
+
 | Gate | Evidence required | Accountable reviewer |
 | --- | --- | --- |
 | G1 · Intent and brand | Brief, acceptance criteria, brand review if applicable | Product / brand |
@@ -13,6 +17,9 @@
 | G9 · SEO and content | Metadata, links, localization, accurate copy | SEO / content |
 | G10 · Operations | Runtime/hosting compatibility, TLS, DNS, preview, rollback and verification plan | Network / DevOps |
 | G11 · Release assurance | Independent review, applicable gate decisions and owner approval | Release auditor + owner |
+| G12 · Creative quality | Independent rendered evidence and creative rubric; resolve before G11 | Independent creative reviewer and owner as applicable |
+
+## What a result means
 
 | Status | Meaning |
 | --- | --- |
@@ -20,6 +27,8 @@
 | **FAIL** | Evidence shows a requirement is not met |
 | **BLOCKED** | Required evidence, tooling or decision is missing |
 | **N/A** | Not applicable; factual reason recorded |
+
+## Technical enforcement
 
 Wire applicable gates into stack-specific CI and protected branches; do not use prose as a substitute for enforcement. Separate pre-release and post-deployment evidence. Material legal issues, unsafe data handling and unresolved high/critical security findings are not waivable by an agent. See the [canonical gate policy](../web-army/gates.md).
 
