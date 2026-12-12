@@ -1,0 +1,6 @@
+'use strict';
+const story=document.querySelector('.story');const stage=document.querySelector('.sticky');const frequency=document.querySelector('#frequency');const reading=document.querySelector('#reading');const waveform=document.querySelector('#waveform');let frame=0;
+function renderProgress(){frame=0;if(reduced.matches){stage.style.removeProperty('--scale');stage.style.removeProperty('--progress');return;}const rect=story.getBoundingClientRect();const range=Math.max(1,rect.height-stage.offsetHeight);const progress=Math.min(1,Math.max(0,-rect.top/range));stage.style.setProperty('--scale',String(1+progress*.26));stage.style.setProperty('--progress',String(progress));}
+function schedule(){if(!frame)frame=requestAnimationFrame(renderProgress)}
+addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduced.addEventListener('change',schedule);schedule();
+function renderWave(){const value=Number(frequency.value);reading.value=`${value} Hz`;const cycles=1+value/130;const path=Array.from({length:161},(_,i)=>{const x=i*4;const y=130+Math.sin(i/160*Math.PI*2*cycles)*58;return `${i?'L':'M'}${x} ${y.toFixed(2)}`}).join(' ');waveform.setAttribute('d',path)}frequency.addEventListener('input',renderWave);renderWave();
