@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "primitives": [
+    {
+      "id": "scroll-progress",
+      "module": "primitives/motion.mjs",
+      "contract": "primitives/motion.md",
+      "test": "tests/motion.test.mjs",
+      "dependencies": [],
+      "browser_evidence": "required in target project"
+    },
+    {
+      "id": "pointer-tilt",
+      "module": "primitives/motion.mjs",
+      "contract": "primitives/motion.md",
+      "test": "tests/motion.test.mjs",
+      "dependencies": [],
+      "browser_evidence": "required in target project"
+    },
+    {
+      "id": "reveal",
+      "module": "primitives/motion.mjs",
+      "contract": "primitives/motion.md",
+      "test": "tests/motion.test.mjs",
+      "dependencies": [],
+      "browser_evidence": "required in target project"
+    }
+  ]
+}

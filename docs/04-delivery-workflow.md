@@ -51,3 +51,5 @@ These companion tools are references, not bundled executables. Validate stack/pl
 ---
 
 [Main README](../README.md) · [All chapters](README.md)
+
+For material visual work, [creative studio workflow](../web-army/creative-workflow.md) adds concept exploration, prototype, rendered critique and G12.

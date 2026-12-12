@@ -5,14 +5,14 @@ webdev-army/
 ├── README.md                     # Visual guide and chapter links
 ├── AGENTS.md                     # Shared entry point
 ├── CLAUDE.md                     # Imports AGENTS.md
-├── agents/                       # Canonical 16 roles + orchestrator
+├── agents/                       # Canonical 19 roles + orchestrator
 ├── .claude/
-│   ├── agents/                   # 16 Markdown adapters
-│   └── skills/                   # 14 discovery wrappers
+│   ├── agents/                   # 19 Markdown adapters
+│   └── skills/                   # 22 discovery wrappers
 ├── .codex/
 │   ├── config.toml                # Default concurrency
-│   └── agents/                   # 16 native TOML adapters
-├── .agents/skills/               # 14 reusable skills
+│   └── agents/                   # 19 native TOML adapters
+├── .agents/skills/               # 22 reusable skills
 │   ├── ub-mode/                  # Original pinned Uncle Bob skill + license
 │   ├── website-strategy/
 │   ├── responsive-design/
@@ -67,3 +67,5 @@ The existing `web-army/` internal directory name remains unchanged for compatibi
 ---
 
 [Main README](../README.md) · [All chapters](README.md)
+
+New directories: `creative-library/`, `evaluation/`, `references/`; see [creative studio](23-creative-studio.md).

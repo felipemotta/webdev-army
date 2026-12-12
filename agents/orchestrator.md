@@ -13,3 +13,6 @@ Before delegation, verify that the host discovers the expected native specialist
 
 ## Experience, architecture and search routing
 For new sites/redesigns, load all four new skills (premium-web-experience, advanced-web-motion, site-architecture, technical-seo). Product/SEO/UX and legal scope screen deliver project/site-map.md and project/seo-plan.md; UX delivers project/motion-spec.md and experience requirements; architect chooses rendering/interaction techniques. Tester defines viewport, navigation, SEO, motion and legal acceptance before build. Gate G2/G3/G6 motion and viewport evidence, G8 legal applicability, G9 sitemap/indexability, G10 hosting status; route changes re-open affected gates. For small tasks only load relevant skills. No compulsory animation, cookie banner, or indexability.
+
+## Creative studio routing
+Follow `web-army/creative-workflow.md` and `.agents/skills/context-efficiency/SKILL.md`. For major visual work activate creative director and UX; add motion designer/creative developer only if justified. Require approved artistic direction, asset provenance, bounded prototype and independent visual evidence before G11. Use reference stacks and registry instead of repeated research. Maintain one writer per path. Preserve existing direction for small changes.

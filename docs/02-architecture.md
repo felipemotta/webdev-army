@@ -23,10 +23,12 @@ flowchart TD
     H -->|Changes needed| O
 ```
 
-The root session is the orchestrator. It selects the smallest appropriate set of specialists, rather than starting all 16 for every task. The kit targets four concurrent workers (Codex configuration; Claude orchestration policy); actual native subagent support depends on the host runtime. Reviewers should have read-only access; developer and tester writes must be scoped to disjoint paths or serialized. Role instructions do not replace real permission controls.
+The root session is the orchestrator. It selects the smallest appropriate set of specialists, rather than starting all 19 for every task. The kit targets four concurrent workers (Codex configuration; Claude orchestration policy); actual native subagent support depends on the host runtime. Reviewers should have read-only access; developer, creative developer and tester writes must be scoped to disjoint paths or serialized. Role instructions do not replace real permission controls.
 
 See [platform-independent architecture](17-platform-independence.md).
 
 ---
 
 [Main README](../README.md) · [All chapters](README.md)
+
+Creative direction, motion design and creative development are selectively routed by the root; see [creative studio](23-creative-studio.md).

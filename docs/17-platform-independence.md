@@ -1,6 +1,6 @@
 # Platform-independent architecture
 
-One source of intelligence, multiple execution engines. The root session is the orchestrator; there are 16 delegated specialist roles. Both adapters read the same canonical instructions and skills, with no duplicated role intelligence or build step.
+One source of intelligence, multiple execution engines. The root session is the orchestrator; there are 19 delegated specialist roles. Both adapters read the same canonical instructions and skills, with no duplicated role intelligence or build step.
 
 ```mermaid
 flowchart TD
@@ -18,7 +18,7 @@ flowchart TD
 | --- | --- |
 | [AGENTS.md](../AGENTS.md) | Shared root entry and safety policy |
 | [CLAUDE.md](../CLAUDE.md) | Native import of shared entry point |
-| [agents/](../agents/README.md) | Canonical orchestrator and 16 roles |
+| [agents/](../agents/README.md) | Canonical orchestrator and 19 roles |
 | `.agents/skills/` | Canonical skills, including exact upstream ub-mode |
 | `.codex/agents/` | Native Codex TOML adapters |
 | `.claude/agents/` | Native Claude Code Markdown adapters |
@@ -34,3 +34,5 @@ Open the installed website root, review trust/permission prompts, and start a ne
 See [engine comparison](18-engine-comparison.md) and [quick start](12-quick-start.md).
 
 [Main README](../README.md) · [All chapters](README.md)
+
+For 2.0 additionally smoke-test creative-director and creative-developer with scoped read-only tasks in both hosts.

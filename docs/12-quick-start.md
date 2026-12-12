@@ -11,22 +11,22 @@ git commit -m "Initialize WebDev Army"
 git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/webdev-army.git
 git push -u origin main
-git tag v1.1.0
-git push origin v1.1.0
+git tag v2.0.0
+git push origin v2.0.0
 ```
 
 If the repository already exists, do not reinitialize it or recreate an existing tag; commit the reviewed upgrade on a branch instead.
 
 ### 2. Install the kit into a website repository
 
-Clone or create the website separately from the central kit. Copy `AGENTS.md`, `CLAUDE.md`, `agents/`, `.codex/`, `.claude/`, `.agents/`, `web-army/` and `project/` into its root, reviewing conflicts and preserving existing project context. Alternatively, use the optional kit installer and validator (Python 3.11+ required for these utilities only):
+Clone or create the website separately from the central kit. Copy `AGENTS.md`, `CLAUDE.md`, `agents/`, `.codex/`, `.claude/`, `.agents/`, `web-army/`, `creative-library/`, `evaluation/`, `references/` and `project/` into its root, reviewing conflicts and preserving existing project context. Alternatively, use the optional kit installer and validator (Python 3.11+ required for these utilities only):
 
 ```bash
 python /path/to/webdev-army/scripts/validate.py
 python /path/to/webdev-army/scripts/install.py /path/to/my-website
 ```
 
-The installer copies `AGENTS.md`, `CLAUDE.md`, `agents/`, `.codex/`, `.claude/`, `.agents/`, `web-army/` and `project/`. It preserves existing project files, skips identical files and reports conflicting kit files for manual review rather than overwriting them. Commit the reviewed result in the website repository.
+The installer copies `AGENTS.md`, `CLAUDE.md`, `agents/`, `.codex/`, `.claude/`, `.agents/`, `web-army/`, `creative-library/`, `evaluation/`, `references/` and `project/`. It preserves existing project files, skips identical files and reports conflicting kit files for manual review rather than overwriting them. Commit the reviewed result in the website repository.
 
 ### 3. Provide the business context
 
@@ -74,3 +74,5 @@ For each business, keep a separate ChatGPT Project if useful, with the central k
 ---
 
 [Main README](../README.md) · [All chapters](README.md)
+
+The 2.0 installer also copies creative-library, evaluation and references; complete the new creative-direction, visual-references and asset-manifest templates when applicable.

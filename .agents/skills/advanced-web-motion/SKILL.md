@@ -18,3 +18,5 @@ Prefer compositor-friendly transform/opacity, avoid per-frame layout reads/write
 - https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations
 - https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API
 - https://www.w3.org/TR/WCAG22/
+
+For cinematic work also load motion-choreography and creative-component-reuse; consult registry before implementing a new effect.

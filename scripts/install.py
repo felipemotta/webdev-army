@@ -8,7 +8,7 @@ def install(source: Path, target: Path) -> int:
     if target == source or source in target.parents:
         raise ValueError("Choose a website directory outside the kit")
     files = [source / "AGENTS.md", source / "CLAUDE.md"]
-    for directory in ("agents", ".codex", ".claude", ".agents", "web-army", "project"):
+    for directory in ("agents", ".codex", ".claude", ".agents", "web-army", "project", "creative-library", "evaluation", "references"):
         files.extend(p for p in (source / directory).rglob("*") if p.is_file())
     conflicts = []
     for item in sorted(files):

@@ -1,0 +1,2 @@
+# Controlled benchmark briefs
+These four briefs are evaluation inputs, not completed flagship websites. Use same assets, approved brief, baseline, budget, test plan and engine settings on separate branches/worktrees. Record native delegation, elapsed time, cost/tokens if available, rework, defects, G12 and maintainability change task. Do not publish fictional content. Use existing engine-comparison protocol; compare multiple runs before generalizing.

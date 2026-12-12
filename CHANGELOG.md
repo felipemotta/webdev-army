@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0 — Agentic Creative Studio
+
+- Three creative specialists, eight canonical skills and native adapters.
+- G12 independent visual evaluation and bounded prototype/repair workflow.
+- Reference profiles, asset and direction templates, reusable motion primitives and four benchmark briefs.
+- Registry-based validation and updated optional installer.
+- Original examples preserved; full flagship builds and native/browser verification remain separate.
+
 ## 1.1.0 — Experience and discovery
 
 - Four canonical skills and Claude wrappers: premium viewport UX, advanced motion, site architecture, technical SEO.

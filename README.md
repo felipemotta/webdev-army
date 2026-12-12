@@ -6,7 +6,7 @@
 
 **A brand- and platform-independent, orchestrated AI agency for the entire website lifecycle.**
 
-`16 specialists` · `14 reusable skills` · `11 release gates` · `1 orchestrator` · `v1.1.0`
+`19 specialists` · `22 reusable skills` · `12 release gates` · `1 orchestrator` · `v2.0.0`
 
 [Quick start](docs/12-quick-start.md) · [All documentation](docs/README.md) · [Changelog](CHANGELOG.md)
 
@@ -47,7 +47,7 @@ Turn business intent into distinctive, responsive, secure and maintainable websi
 | [Mission](docs/01-mission.md) | Purpose, operating model and scope |
 | [Architecture](docs/02-architecture.md) | Graphical multi-agent architecture and delegation |
 | [Platform independence](docs/17-platform-independence.md) | Shared intelligence and native adapters for Codex and Claude Code |
-| [The army](docs/03-agents.md) | Responsibilities of all 16 specialists |
+| [The army](docs/03-agents.md) | Responsibilities of all 19 specialists |
 
 ## 02 · Engineering and delivery
 
@@ -56,7 +56,7 @@ Build incrementally, test during development, and enforce Uncle Bob's ub-mode th
 | Chapter | Explore |
 | --- | --- |
 | [Delivery workflow](docs/04-delivery-workflow.md) | Lifecycle, TDD cycle, clean code and deterministic checks |
-| [Definition of done](docs/10-definition-of-done.md) | Eleven release gates and acceptance evidence |
+| [Definition of done](docs/10-definition-of-done.md) | Twelve release gates and acceptance evidence |
 
 ## 03 · Brand and experience
 
@@ -120,3 +120,10 @@ Maintain one reusable kit, with separate business context and source code in eac
 **WEBDEV ARMY** · Business intent → Specialist execution → Verified outcomes.
 
 </div>
+
+## 07 · Creative studio 2.0
+Engineering precision. Artistic freedom. Intelligent execution.
+
+[Creative workflow](web-army/creative-workflow.md) · [Reference stacks](web-army/reference-stacks.md) · [G12 rubric](evaluation/creative-rubric.md) · [Creative library](creative-library/README.md) · [Benchmark briefs](evaluation/benchmark-briefs/README.md) · [Upgrade guide](docs/23-creative-studio.md)
+
+The new native roles and skills add concept exploration, asset direction, motion choreography, component reuse and bounded browser critique. The original four demos remain historical references; the new gallery is a primitive showcase, not a claim of award-winning production sites.

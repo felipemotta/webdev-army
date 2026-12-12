@@ -11,3 +11,6 @@ The shared agent intelligence is in `agents/`; reusable skills are in `.agents/s
 Owner decisions and actual results belong in the website's `project/` context, not the reusable army. Keep brand-specific data out of the central kit.
 
 For new sites and significant redesigns, require a project site map, technical SEO plan, viewport-aware section contract and motion storyboard. Load the four skills `premium-web-experience`, `advanced-web-motion`, `site-architecture`, `technical-seo` as triggered. No new brand-specific defaults.
+
+## Creative studio 2.0
+For new sites and material visual changes follow `web-army/creative-workflow.md`, `web-army/reference-stacks.md` and `evaluation/creative-rubric.md`. Use the Creative Director, Motion Designer and Creative Developer selectively. Load art-direction, visual-reference-analysis and visual-quality-evaluation when triggered; use creative-component-reuse and design-system-governance for implementation. Creative Developer may edit only assigned motion/effects paths under the same restrictions as developer. This scoped Creative Developer authorization supersedes older role wording that names only developer and tester; all other roles remain read-only. Existing rules remain mandatory. Use context-efficiency for task packets. G12 is required when applicable before G11.

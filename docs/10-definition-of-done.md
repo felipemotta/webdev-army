@@ -29,3 +29,5 @@ Wire applicable gates into stack-specific CI and protected branches; do not use 
 
 ## Experience and SEO evidence
 G2: viewport section contract and motion storyboard. G3/G6: reduced motion and actual profiling. G8: applicable legal route and consent verification. G9: route/indexability matrix and crawl evidence. G10: hosting status and redirect checks. The [gate policy](../web-army/gates.md) is authoritative.
+
+G12: [Creative quality rubric](../evaluation/creative-rubric.md) — independent rendered evidence and score; resolve before G11.

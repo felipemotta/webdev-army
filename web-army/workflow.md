@@ -25,3 +25,6 @@ The root reads `agents/orchestrator.md`; delegate through the active host only. 
 
 ## Experience and SEO deliverables
 For new sites and redesigns, DISCOVERY creates search intent and site-map with applicable legal routes. DESIGN creates section sizing/gutters and motion storyboard, SEO route matrix and render strategy; BUILD verifies representative viewport and scroll/pagination behavior in increments; VERIFY checks G2/G3/G6/G8/G9/G10 against actual evidence, not just screenshots. Use the four new canonical skills and project templates.
+
+## Creative studio extension
+Follow [creative workflow](creative-workflow.md) for risk-based creative routing, concept exploration, prototype and browser repair loops. G12 applies to material visual work and must be resolved before G11. Keep existing safety, evidence and approval constraints.

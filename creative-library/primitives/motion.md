@@ -1,0 +1,5 @@
+# Motion controller contract
+- `mountScrollProgress(section, stage, {inset})`: writes --progress on visible bounded stage; use CSS sticky and a meaningful static composition. Inset is sticky top in CSS pixels. Native scroll; no scroll lock. On reduced motion removes property. Caller handles short viewport/mobile layout.
+- `mountTilt(element,{max})`: writes --tilt-x/y; element should be stable untransformed hit area with transformed child. Fine pointer only; reset leave/cancel/blur and preference changes; max 12 degrees.
+- `mountReveal(elements,{duration})`: non-blocking, once-per-element WAAPI reveal; content remains present before observer and without JS. Avoid interactive text/controls as animation targets. Reduced motion skips/cancels animation.
+- Every mount returns idempotent cleanup; call when removed/unmounted. No external dependencies. Unit tests cover pure geometry; DOM lifecycle, device performance, screenshots and browser compatibility require actual browser checks. Original code supplied with kit; review repository licensing before redistribution.

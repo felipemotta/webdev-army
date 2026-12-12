@@ -20,3 +20,5 @@ Review actual screenshots at 320, 375, 390, 430, 768 portrait/landscape, 1024, 1
 - https://www.apple.com/chde/macbook-neo/ (experience reference, not source code)
 - https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length
 - https://www.w3.org/TR/WCAG22/
+
+For material visual work also use art-direction, visual-reference-analysis, design-system-governance and visual-quality-evaluation. G12 augments existing checks.

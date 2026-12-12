@@ -22,3 +22,10 @@ Edit the role files here, not the platform adapters. The root session uses [orch
 | [ux_ui_designer](ux_ui_designer.md) | `ux_ui_designer` | `ux-ui-designer` |
 
 Adapters contain routing instructions and require reading the shared file; they do not automatically import it. Keep adapter descriptions aligned with the role purpose.
+
+## Creative studio adapters
+| Canonical role | Codex native ID | Claude Code native ID |
+|---|---|---|
+| [Creative Director](creative_director.md) | `creative_director` | `creative-director` |
+| [Motion Designer](motion_designer.md) | `motion_designer` | `motion-designer` |
+| [Creative Developer](creative_developer.md) | `creative_developer` | `creative-developer` |
