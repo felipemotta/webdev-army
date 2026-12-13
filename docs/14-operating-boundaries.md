@@ -16,3 +16,9 @@ The army helps you deliver and review a website, but it does not take ownership 
 ---
 
 [Main README](../README.md) · [All chapters](README.md)
+
+## Execution and billing
+The skeleton exporter prepares files but does not create a hosted repository or buy compute. Container build and model authentication require separate validation. Local inference avoids API fees only when the selected endpoint and model actually run locally. Direct chat is limited by tools. Follow [execution protocol](../web-army/execution-protocol.md).
+
+## Context and integrations
+Native MCP setup is optional. Secrets brokers, central MCP configuration generation, retrieval databases and automated learning are not bundled. The [context and integrations guides](context-integrations/README.md) explain setup, verification and governance; actual enforcement depends on the host and services.

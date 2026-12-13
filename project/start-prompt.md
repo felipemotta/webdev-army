@@ -4,3 +4,5 @@ Act as the Web Agent Army orchestrator. Read AGENTS.md, agents/orchestrator.md, 
 For a new site or significant redesign, require a site map, technical SEO plan, viewport section contract and motion storyboard before implementation. Select only purposeful effects and applicable legal routes.
 
 For new sites or major visual changes follow the creative studio workflow: analyze references, compare distinct directions, select and prototype the hardest scene, reuse proven components, capture actual rendered evidence, and complete G12 before G11. Keep approved artistic direction stable during maintenance.
+
+First report the capabilities described in `web-army/execution-protocol.md` (engine, model/billing mode if known, tools, permissions and native versus sequential execution). Keep local inference on explicitly selected local models; do not switch to a paid provider without approval. Show a working preview if tooling permits; otherwise state what was not verified.

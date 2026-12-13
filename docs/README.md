@@ -64,3 +64,9 @@ Choose a guide based on what you want to achieve. You do not need to read every 
 Visual references: [responsive layout](responsive-layout.svg) · [motion levels](motion-levels.svg) · [animated illustration](motion-preview.gif) · [stack examples](website-stack-examples.svg).
 
 [Historical footer](99-footer.md) · [Changelog](../CHANGELOG.md)
+
+## Installation and AI access
+Start with [execution options](installation/README.md): [skeleton](installation/template.md), [cloud](installation/cloud.md), [Docker](installation/docker.md), [native](installation/native.md), [local AI](installation/local-ai.md), [subscription/API](installation/ai-access.md), [direct LLM](installation/advisory.md) and [verification](installation/verification.md).
+
+## Context & integrations
+[Overview](context-integrations/README.md) · [Secrets](context-integrations/secrets.md) · [MCP](context-integrations/mcp.md) · [Knowledge architecture](context-integrations/knowledge.md) · [RAG / GraphRAG / KAG](context-integrations/retrieval.md) · [Context engineering](context-integrations/context-engineering.md) · [Knowledge governance](context-integrations/governance.md). Start with local files and native tools; advanced services are optional.

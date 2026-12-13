@@ -63,3 +63,6 @@ for primitive in json.loads((root / 'creative-library/registry.json').read_text(
     for field in ('module', 'contract', 'test'):
         assert (root / 'creative-library' / primitive[field]).is_file(), primitive[field]
 print(f'PASS: {len(roles)} shared roles, {len(skills)} skills, both adapter sets, configuration, upstream hashes, technology references, README links and illustration files')
+
+from validate_execution import validate_execution
+validate_execution(root)

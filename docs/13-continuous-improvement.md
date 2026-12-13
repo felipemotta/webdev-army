@@ -20,3 +20,6 @@ When a website yields a reusable lesson, propose it as a reviewed change to the 
 ---
 
 [Main README](../README.md) · [All chapters](README.md)
+
+## Updating the skeleton
+Export a fresh skeleton from the reviewed core version, inspect and publish its changes separately. Existing website repositories stay pinned until the owner reviews an upgrade. Do not overwrite their business context or existing engine/container configurations.

@@ -1,5 +1,5 @@
 {
-  "version": "2.1.1",
+  "version": "2.2.0",
   "roles": [
     "accessibility",
     "brand_manager",
@@ -61,6 +61,16 @@
     "project/creative-direction.md",
     "project/visual-references.md",
     "project/asset-manifest.md",
-    "creative-library/registry.json"
+    "creative-library/registry.json",
+    "web-army/execution-protocol.md",
+    "web-army/local-only-policy.json",
+    "opencode.json",
+    ".opencode/agents/army.md",
+    ".devcontainer/devcontainer.json",
+    ".devcontainer/Dockerfile",
+    "compose.yaml",
+    "scripts/army.py",
+    "scripts/validate_execution.py",
+    "web-army/context-integrations.md"
   ]
 }

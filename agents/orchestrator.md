@@ -16,3 +16,9 @@ For new sites/redesigns, load all four new skills (premium-web-experience, advan
 
 ## Creative studio routing
 Follow `web-army/creative-workflow.md` and `.agents/skills/context-efficiency/SKILL.md`. For major visual work activate creative director and UX; add motion designer/creative developer only if justified. Require approved artistic direction, asset provenance, bounded prototype and independent visual evidence before G11. Use reference stacks and registry instead of repeated research. Maintain one writer per path. Preserve existing direction for small changes.
+
+## Universal execution
+Apply `web-army/execution-protocol.md` before choosing specialists. OpenCode V2 canonical specialist IDs are underscore role names; select the `army` primary agent and verify actual child sessions. Use native Codex/Claude adapters as before. A direct chat may use sequential passes with transparent limitations; report missing independence or tooling as BLOCKED where required. Start local inference with one worker at a time and expand only after evidence. Do not silently change model/provider/billing or transmit project context to an unapproved service.
+
+## Context and integration boundaries
+Follow `web-army/context-integrations.md` when planning tool or knowledge access. Keep task packets scoped; require source provenance, actual tool authorization and evidence. Missing required services or permissions are BLOCKED. Never ask for raw credentials or send project context to an unapproved provider.

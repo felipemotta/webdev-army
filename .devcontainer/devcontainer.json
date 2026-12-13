@@ -1,0 +1,31 @@
+{
+  "name": "WebDev Army",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  "remoteUser": "node",
+  "updateRemoteUserUID": true,
+  "forwardPorts": [
+    4173,
+    5173,
+    3000,
+    8080
+  ],
+  "portsAttributes": {
+    "4173": {
+      "label": "Static website preview",
+      "onAutoForward": "notify"
+    },
+    "5173": {
+      "label": "Development preview",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "python3 scripts/army.py doctor",
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}

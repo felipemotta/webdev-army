@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.2.0 — Universal Execution Environment
+
+- Adds a self-contained, versioned website skeleton exporter and conflict-safe attach installer.
+- Adds optional Dev Container and Docker Compose configuration, with Codespaces setup instructions.
+- Adds OpenCode V2 primary and specialist adapters, local Ollama guidance, subscription/API setup and direct LLM capability protocol.
+- Adds launch, diagnostic and static preview helpers, and static execution validation.
+- Restructures the README around project creation, environment choice, AI access and building a website.
+- Adds a portable context and integrations contract plus six guides covering secrets, MCP, knowledge architecture, RAG/GraphRAG/KAG, context engineering and governance; advanced services remain optional and are not bundled.
+- Preserves existing roles, skills, creative examples and quality gates. Live authentication, containers, model execution and native delegation require target-environment verification.
+
 ## 2.1.1 — Clearer documentation and contribution guide
 
 - Restructures the main README around what WebDev Army is, examples, usage, contributions and documentation.

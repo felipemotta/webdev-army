@@ -44,3 +44,6 @@ See [engine comparison](18-engine-comparison.md) and [quick start](12-quick-star
 [Main README](../README.md) · [All chapters](README.md)
 
 For 2.0 additionally smoke-test creative-director and creative-developer with scoped read-only tasks in both hosts.
+
+## OpenCode V2 and other environments
+The `.opencode/agents/` files map 19 native specialist IDs to canonical underscore names; `army` is the primary agent. `opencode.json` uses the V2 permissions schema. Native, container and cloud workspaces share the same kit. Choose an explicitly local or approved cloud model; do not assume all models support tools or visual critique. Direct chat uses the [capability protocol](../web-army/execution-protocol.md), not assumed independent delegation. See [setup options](installation/README.md) and [verification](installation/verification.md). No native integration has been certified by static validation alone.

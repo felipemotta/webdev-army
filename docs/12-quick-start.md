@@ -1,78 +1,43 @@
 # Quick start
 
-Use this guide to add WebDev Army to a new or existing website. The central kit stays separate from your website's code and business context.
+Create your own website workspace and start an AI coding session. The core repository contains shared intelligence; your website has its own code and context.
 
-[Main README](../README.md) · [Documentation](README.md)
-
-## 1. Prepare your tools
-
-Install Git, either Codex or Claude Code, and Python 3.11+ if you want to use the optional installer and validator. Authenticate your chosen AI tool. You do not need a GitHub account to view the local examples.
+## 1. Create or attach
 
 ```bash
-git clone https://github.com/felipemotta/webdev-army.git
+git clone --branch v2.2.0 https://github.com/felipemotta/webdev-army.git
 cd webdev-army
-python scripts/validate.py
+python scripts/create_skeleton.py ../my-website
+cd ../my-website
 ```
 
-To preview the examples, open `examples/flagship/index.html` locally in a browser. No build step is needed.
+Requires Git and Python 3.11+. Use `python3` or `py -3` where appropriate. The exporter copies the reviewed kit into a new, separate directory; no provider or website framework is selected. To use a published GitHub template, follow [template setup](installation/template.md). For an existing website use [native/attach instructions](installation/native.md).
 
-## 2. Install the kit in your website folder
+## 2. Open an environment
 
-From the kit root, choose a separate folder (replace the sample path):
+Choose [cloud Codespaces](installation/cloud.md), [local Docker or VS Code Dev Containers](installation/docker.md), or [native development](installation/native.md). Open the website directory, not the core kit.
+
+## 3. Choose AI access and start
 
 ```bash
-python scripts/install.py ../my-website
+python scripts/army.py doctor
+python scripts/army.py setup codex
+# Run the reviewed command printed above, authenticate, then:
+python scripts/army.py start codex
 ```
 
-This copies the shared instructions, native adapters, skills, policies, creative library, evaluation and reference material, and project templates. Identical files are skipped; existing project files are preserved. Conflicting kit files are reported for manual review. Review the result before committing. The installer is not an automatic updater or website generator.
+You can choose `claude` or `opencode` instead. Follow [AI authentication](installation/ai-access.md) or [local AI](installation/local-ai.md). A capable AI chat can also follow the [direct AI protocol](installation/advisory.md).
 
-Manual alternative: copy `AGENTS.md`, `CLAUDE.md`, `agents/`, `.codex/`, `.claude/`, `.agents/`, `web-army/`, `creative-library/`, `evaluation/`, `references/` and `project/` into the website root, including hidden folders, reviewing conflicts first.
+## 4. Describe the website
 
-## 3. Describe the website you want
+Use [the start prompt](../project/start-prompt.md), then explain the audience, brand, desired experience and goal. Complete the project brief, brand and experience requirements with the Army as needed. It should establish capabilities, propose a creative direction, build in tested slices and request approval before publication.
 
-Start with the brief and brand. The orchestrator can help fill in the remaining context as needed. Mark unknowns honestly; never add secrets or customer records.
+## 5. Preview and review
 
-| File | What to provide |
-| --- | --- |
-| [Business brief](../project/brief.md) | Audience, goal, offer and success criteria |
-| [Brand](../project/brand.md) | Identity, positioning, visual references |
-| [Data inventory](../project/data-inventory.md) | Markets, data, vendors and hosting |
-| [Technical requirements](../project/technical-requirements.md) | Current stack, budget, traffic and constraints |
-| [Experience requirements](../project/experience-requirements.md) | Layout, interactions and motion preferences |
-| [Creative direction](../project/creative-direction.md), [references](../project/visual-references.md), [assets](../project/asset-manifest.md) | Artistic concept, inspirations and asset rights when relevant |
+Ask the agent to run the actual development server and identify the preview URL. A container can forward its port privately. Ask for test evidence, outstanding risks and actual independent reviews. Missing tools are not a pass. See [quality gates](10-definition-of-done.md).
 
-For new sites and major redesigns, the army also defines a [site map](../project/site-map.md), [SEO plan](../project/seo-plan.md) and [motion storyboard](../project/motion-spec.md).
+[All installation options](installation/README.md) · [Main README](../README.md)
 
-## 4. Start the army
+## Optional: connect tools and knowledge
 
-Open the **website root**, not the central kit, in Codex or Claude Code. Review project trust and tool permissions. Run `codex` or `claude` from that folder if you use the CLI. Check [native agent discovery](17-platform-independence.md) before relying on independent reviews.
-
-Use the [full start prompt](../project/start-prompt.md), or begin with:
-
-```text
-Act as my WebDev Army orchestrator. Read AGENTS.md and the applicable
-workflow, gates, project context and skills. Inspect the existing website.
-Select only the specialists needed. Propose a creative direction and the
-simplest maintainable approach. Apply clean-code, testing and relevant
-security, privacy and legal checks. Report actual evidence and risks.
-Do not publish, push or change production without my approval.
-My objective is: [describe your website or change].
-```
-
-## 5. Review the result
-
-Approve major creative and technology decisions. Ask for actual browser previews, test results, known limitations and remaining risks. Approve publication only when relevant gates are satisfied. See [delivery workflow](04-delivery-workflow.md) and [quality gates](10-definition-of-done.md).
-
-## Which tool should I use?
-
-| Tool | Best use |
-| --- | --- |
-| ChatGPT | Strategy, requirements, creative critique and planning; provide repo access where available |
-| Codex | Native specialist adapters, implementation and tests |
-| Claude Code | Native specialist adapters, implementation and tests |
-
-Ordinary chat role passes are not independent native agents. Tool availability and permissions affect execution. See [engine comparison](18-engine-comparison.md) for a fair comparison.
-
-## Updating an existing installation
-
-Choose a reviewed kit release, then rerun the installer and resolve kit conflicts manually. Preserve website-specific context. Do not reinitialize an existing Git repository, recreate an existing tag or silently overwrite local changes. For kit maintenance, see [contributing](../CONTRIBUTING.md).
+Use the [Context & Integrations guides](context-integrations/README.md) for safe credentials, MCP, knowledge sources, RAG/KAG and context engineering. The default file-based workflow needs no extra service.

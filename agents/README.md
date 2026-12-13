@@ -35,3 +35,6 @@ Edit the shared role files here, not duplicated instructions in platform adapter
 Adapters point to the shared role file; they do not automatically import it. Confirm actual native discovery before relying on independent review.
 
 [Role responsibilities](../docs/03-agents.md) · [Platform integration](../docs/17-platform-independence.md)
+
+## OpenCode V2
+The 19 specialist IDs match the canonical underscore file names in this table. `.opencode/agents/army.md` is the primary coordinator; all others are child specialists. The adapters reference the same canonical role and skills. Check actual discovery and permissions using [execution setup](https://github.com/felipemotta/webdev-army/tree/v2.2.0/docs/installation) in the core repository; the execution policy is also copied into website projects.

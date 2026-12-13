@@ -35,3 +35,9 @@ The `project/` folder contains brief, brand, data inventory, technical and exper
 The internal folder name `web-army/` remains unchanged for compatibility.
 
 [Main README](../README.md) · [All documentation](README.md)
+
+## Universal execution (2.2)
+`.opencode/agents/` and `opencode.json` integrate OpenCode V2. `.devcontainer/` and `compose.yaml` define optional development environments. `scripts/create_skeleton.py` exports the checked-out core to a standalone workspace; `skeleton/` contains its README and ignore template. `scripts/army.py` provides setup hints, diagnostics, launch and static preview; `scripts/validate_execution.py` checks static integration. See [execution options](installation/README.md).
+
+## Context and integrations
+`web-army/context-integrations.md` is the portable contract copied into website projects; `docs/context-integrations/` contains the core's detailed guides. No mandatory database or MCP server is added.

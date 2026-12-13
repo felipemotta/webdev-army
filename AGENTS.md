@@ -14,3 +14,9 @@ For new sites and significant redesigns, require a project site map, technical S
 
 ## Creative studio 2.0
 For new sites and material visual changes follow `web-army/creative-workflow.md`, `web-army/reference-stacks.md` and `evaluation/creative-rubric.md`. Use the Creative Director, Motion Designer and Creative Developer selectively. Load art-direction, visual-reference-analysis and visual-quality-evaluation when triggered; use creative-component-reuse and design-system-governance for implementation. Creative Developer may edit only assigned motion/effects paths under the same restrictions as developer. This scoped Creative Developer authorization supersedes older role wording that names only developer and tester; all other roles remain read-only. Existing rules remain mandatory. Use context-efficiency for task packets. G12 is required when applicable before G11.
+
+## Execution environments (2.2)
+Read `web-army/execution-protocol.md` at session start and report the actual engine, model/billing mode if known, available tools, native versus sequential execution and limitations. OpenCode V2 adapters use `.opencode/agents/` and `opencode.json`; verify discovery before delegation. Direct LLM sessions follow the same policy but do not claim independent agents or tests they cannot execute. Local models start with one worker at a time; no unapproved paid fallback. All previous security, write-scope and release approval rules remain mandatory.
+
+## Context and integrations
+Read `web-army/context-integrations.md` before using external tools, credentials or knowledge sources. Use only verified authorized capabilities, mandatory instructions directly and task-relevant approved context. Native MCP configuration is optional. Do not claim a vault, retrieval backend or automatic learning is present unless independently verified.
